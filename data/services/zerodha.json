@@ -16,6 +16,10 @@
     ],
     "limits": [
       {
+        "kind": "current-device",
+        "text": "The official page does not say whether the browser you are using is signed out too."
+      },
+      {
         "kind": "other",
         "text": "Kite allows one session on the app and one on the web at the same time. A new login on the same type ends the old one.",
         "evidence": {
@@ -41,10 +45,13 @@
     }
   },
   "passwordChange": {
-    "signsOutOthers": "unknown",
-    "note": "The official page says to reset the password first and clear the sessions if the problem continues.",
+    "signsOutOthers": "yes",
+    "note": "Zerodha says this about a reset after wrong two-factor codes blocked the account. To be sure, also use Clear all.",
     "evidence": {
-      "source": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/it-seems-you-re-not-logged-in",
+      "source": "https://support.zerodha.com/category/your-zerodha-account/your-profile/mail-queries/articles/notification-for-incorrect-2fa",
+      "alsoSee": [
+        "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/it-seems-you-re-not-logged-in"
+      ],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -58,6 +65,20 @@
       ],
       "evidence": {
         "source": "https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/revoke-app-access",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://support.zerodha.com/category/trading-and-markets/general-kite/others-kite/articles/blocked-due-to-suspicious-activity",
+      "steps": [
+        "Reset your Zerodha password",
+        "Use Kill Switch to turn off trading segments",
+        "Ask Zerodha to block the account: email from your registered address, open a ticket, or call from your registered number"
+      ],
+      "note": "Use the contact details on the official page. While the account is blocked, you cannot log in to Kite either.",
+      "evidence": {
+        "source": "https://support.zerodha.com/category/trading-and-markets/general-kite/others-kite/articles/blocked-due-to-suspicious-activity",
         "checked": "2026-12-27",
         "method": "official-docs"
       }

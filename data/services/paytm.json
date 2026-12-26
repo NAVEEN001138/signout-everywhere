@@ -23,12 +23,40 @@
   },
   "passwordChange": {
     "signsOutOthers": "unknown",
-    "note": "The official page we read does not say what happens to other devices.",
+    "note": "The official pages list changing the password and logging out devices as separate steps. Do both.",
     "evidence": {
-      "source": "https://paytm.com/support/using-the-paytm-app/how-to-log-out-of-all-devices-linked-to-your-paytm-app",
+      "source": "https://paytm.com/support/using-the-paytm-app/steps-to-recover-your-hacked-paytm-account",
+      "alsoSee": [
+        "https://paytm.com/support/using-the-paytm-app/how-to-log-out-of-all-devices-linked-to-your-paytm-app"
+      ],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
   },
-  "pages": {}
+  "pages": {
+    "password": {
+      "steps": [
+        "Open Paytm and tap your profile icon",
+        "Tap Security & Privacy, then Change Password"
+      ],
+      "evidence": {
+        "source": "https://paytm.com/support/using-the-paytm-app/steps-to-recover-your-hacked-paytm-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://paytm.com/support/using-the-paytm-app/steps-to-recover-your-hacked-paytm-account",
+      "steps": [
+        "Check your recent payments in Balance & History or Passbook",
+        "Open 24x7 Help in the app and report the payments you did not make",
+        "Ask your bank at once to block your card or freeze your account if money was taken"
+      ],
+      "evidence": {
+        "source": "https://paytm.com/support/using-the-paytm-app/steps-to-recover-your-hacked-paytm-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
 }

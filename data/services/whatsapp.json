@@ -49,7 +49,7 @@
         "Enter the 6-digit code that WhatsApp sends you",
         "If it asks for a PIN you do not know, wait 7 days and try again"
       ],
-      "note": "Never give the 6-digit code to anyone.",
+      "note": "The 6-digit code logs out everyone else at once, even if you do not know the PIN. Never give the code to anyone. Blocking your SIM does not log out other devices.",
       "evidence": {
         "source": "https://faq.whatsapp.com/1131652977717250",
         "checked": "2026-12-27",
