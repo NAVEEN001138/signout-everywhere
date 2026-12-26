@@ -8,7 +8,7 @@ const HELP = `Shows the built page on this computer only. Run "npm run build" fi
 
 Usage: npm run serve -- [--port 8080]
 
-Exit codes: 0 stopped, 1 the port is in use, 2 wrong option.`;
+Exit codes: 0 stopped, 1 the port cannot be used, 2 wrong option.`;
 
 await runCli(async () => {
   const { values } = parseArgs({
@@ -25,7 +25,15 @@ await runCli(async () => {
   }
   const server = createStaticServer(join(resolve(import.meta.dirname, '..'), 'dist', 'site'));
   server.listen(port, '127.0.0.1');
-  await once(server, 'listening');
+  try {
+    await once(server, 'listening');
+  } catch (error) {
+    // Windows answers EACCES, not EADDRINUSE, for some ports that another program holds.
+    const reason = error instanceof Error ? error.message : String(error);
+    console.error(`Port ${port} cannot be used (${reason}).`);
+    console.error('Another program may be using it. Try: npm run serve -- --port 8090');
+    return EXIT.failed;
+  }
   console.log(`Open http://127.0.0.1:${port}/ (press Ctrl+C to stop)`);
   await once(server, 'close');
   return EXIT.ok;
