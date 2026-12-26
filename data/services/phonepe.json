@@ -7,20 +7,38 @@
   "categories": ["money"],
   "regions": ["IN"],
   "signOutEverywhere": {
-    "support": "unknown",
-    "summary": "PhonePe explains how to have a lost account blocked, but not how to sign out other devices.",
-    "reason": "The official article we read covers blocking an account through support. It does not describe a sign-out option.",
+    "support": "partial",
+    "summary": "Signing in on another phone makes that phone the registered one, and the old phone loses access.",
+    "app": [
+      "Install PhonePe on the phone that you want to keep, and log in",
+      "Allow PhonePe to send an SMS from this phone. It becomes the registered device"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "A person who holds your SIM could sign in again on the old phone. If the phone was stolen, ask your mobile operator to block the SIM as well.",
+        "evidence": {
+          "source": "https://www.phonepe.com/terms-conditions/general/",
+          "alsoSee": [
+            "https://www.phonepe.com/blog/trust-and-safety/lost-your-phone-heres-what-you-need-to-do-to-safeguard-your-savings/"
+          ],
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
     "evidence": {
-      "source": "https://www.phonepe.com/blog/trust-and-safety/lost-your-phone-heres-what-you-need-to-do-to-safeguard-your-savings/",
+      "source": "https://www.phonepe.com/terms-conditions/general/",
       "checked": "2026-12-27",
       "method": "official-docs"
     }
   },
   "passwordChange": {
     "signsOutOthers": "unknown",
-    "note": "The official article we read does not cover this.",
+    "note": "The official pages we read do not cover this.",
     "evidence": {
       "source": "https://www.phonepe.com/blog/trust-and-safety/lost-your-phone-heres-what-you-need-to-do-to-safeguard-your-savings/",
+      "alsoSee": ["https://www.phonepe.com/terms-conditions/general/"],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -29,9 +47,12 @@
     "recovery": {
       "url": "https://support.phonepe.com/",
       "steps": [
-        "Open the PhonePe support site",
-        "Report the lost phone and ask them to block the account"
+        "Call PhonePe customer care first and ask them to block the account",
+        "You can also report the lost phone on the PhonePe support site",
+        "Ask your mobile operator to block the SIM",
+        "If money was taken, report it to the cyber crime helpline 1930"
       ],
+      "note": "The customer care numbers are in the official article.",
       "evidence": {
         "source": "https://www.phonepe.com/blog/trust-and-safety/lost-your-phone-heres-what-you-need-to-do-to-safeguard-your-savings/",
         "checked": "2026-12-27",

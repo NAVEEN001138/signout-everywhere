@@ -5,21 +5,35 @@
   "covers": "Zoho Mail and other Zoho apps",
   "domains": ["zoho.com"],
   "categories": ["email", "work"],
-  "regions": ["IN"],
   "signOutEverywhere": {
     "support": "partial",
-    "summary": "You can end sessions one at a time.",
+    "summary": "You can end browser sessions and app sign-ins one at a time. They are in separate lists.",
     "url": "https://accounts.zoho.com/",
     "web": [
       "Sign in at accounts.zoho.com",
-      "Choose Security, then Device Sign-ins",
-      "Choose a device, then remove the browser session",
-      "Also look under Sessions, then Active Sessions"
+      "Open Sessions, then Active Sessions",
+      "Choose a session you do not know, then Terminate",
+      "Open Sessions, then App Sign-Ins, and delete the Zoho mobile apps you do not know"
+    ],
+    "limits": [
+      {
+        "kind": "other-devices",
+        "text": "You cannot delete the main device of the Zoho OneAuth app in this list."
+      },
+      {
+        "kind": "api-tokens",
+        "text": "Also check App passwords under Security. Revoke the ones you did not create.",
+        "evidence": {
+          "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/securing-your-zoho-account",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
     ],
     "evidence": {
-      "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/securing-your-zoho-account",
+      "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/sessions-zohoaccounts",
       "alsoSee": [
-        "https://help.zoho.com/portal/en/kb/accounts/faqs-troubleshooting/faqs/security/articles/i-forgot-to-sign-out-from-my-zoho-account-while-using-a-public-computer-what-should-i-do"
+        "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/securing-your-zoho-account"
       ],
       "checked": "2026-12-27",
       "method": "official-docs"
@@ -27,7 +41,7 @@
   },
   "passwordChange": {
     "signsOutOthers": "optional",
-    "note": "After the change, Zoho asks if you want to end your active sessions. Choose Terminate.",
+    "note": "After the change, tick the option to end your active sessions, then choose Terminate. You can revoke connected apps there too. With a company login, ask your administrator.",
     "evidence": {
       "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/securing-your-zoho-account",
       "checked": "2026-12-27",
@@ -40,6 +54,31 @@
       "steps": ["Sign in at accounts.zoho.com", "Choose Security, then Change Password"],
       "evidence": {
         "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/securing-your-zoho-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "url": "https://accounts.zoho.com/",
+      "steps": [
+        "Sign in at accounts.zoho.com",
+        "Open Sessions, then Connected Apps",
+        "Choose an app you do not know, then Delete"
+      ],
+      "evidence": {
+        "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/sessions-zohoaccounts",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://accounts.zoho.com/password",
+      "steps": [
+        "Choose Forgot Password on the Zoho sign-in page",
+        "Prove that it is you with your recovery email address or phone number"
+      ],
+      "evidence": {
+        "source": "https://help.zoho.com/portal/en/kb/accounts/account-recovery/reset-password/articles/reset-account-password",
         "checked": "2026-12-27",
         "method": "official-docs"
       }

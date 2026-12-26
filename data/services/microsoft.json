@@ -3,7 +3,7 @@
   "id": "microsoft",
   "name": "Microsoft account",
   "covers": "Outlook mail, OneDrive, Windows, Xbox sign-in and other personal Microsoft services",
-  "domains": ["microsoft.com", "live.com"],
+  "domains": ["microsoft.com", "live.com", "xbox.com"],
   "categories": ["email", "identity"],
   "signOutEverywhere": {
     "support": "yes",
@@ -21,7 +21,15 @@
       },
       {
         "kind": "other-devices",
-        "text": "Xbox consoles stay signed in. Sign out on the console itself."
+        "text": "Xbox consoles stay signed in. Sign out on the console. If you cannot reach it, change your password, which protects a saved profile on Xbox One and Series X|S.",
+        "evidence": {
+          "source": "https://support.xbox.com/en-US/help/account-profile/manage-account/compromised-account-solution",
+          "alsoSee": [
+            "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-sign-out-of-your-microsoft-account-everywhere"
+          ],
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
       }
     ],
     "evidence": {

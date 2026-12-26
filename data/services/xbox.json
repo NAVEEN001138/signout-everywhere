@@ -7,7 +7,7 @@
   "categories": ["gaming"],
   "signOutEverywhere": {
     "support": "partial",
-    "summary": "Xbox uses your Microsoft account. The Microsoft button signs out browsers and apps, but not the console.",
+    "summary": "Xbox uses your Microsoft account. The Microsoft button signs out browsers and apps, but not consoles.",
     "url": "https://account.microsoft.com/security",
     "web": [
       "Sign in to the security page of your Microsoft account",
@@ -17,7 +17,21 @@
     "limits": [
       {
         "kind": "other-devices",
-        "text": "The console stays signed in. You need to sign out on the console itself."
+        "text": "Sign out on your own console. If you cannot reach a console, change your password: Xbox says this protects a saved profile on Xbox One and Series X|S.",
+        "evidence": {
+          "source": "https://support.xbox.com/en-US/help/account-profile/manage-account/compromised-account-solution",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
+        "kind": "other-devices",
+        "text": "A password change is not enough for an Xbox 360. Sign in at xbox.com, open Privacy settings and choose Require Profile Download.",
+        "evidence": {
+          "source": "https://support.xbox.com/en-US/help/account-profile/manage-account/compromised-account-solution",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
       },
       {
         "kind": "delay",
@@ -35,9 +49,12 @@
   },
   "passwordChange": {
     "signsOutOthers": "unknown",
-    "note": "The official password page does not say what happens to other devices.",
+    "note": "Xbox says a change protects your saved profile on Xbox One and Series X|S consoles, but not on Xbox 360. The Microsoft password page does not mention other devices.",
     "evidence": {
       "source": "https://support.microsoft.com/en-us/accounts-billing/manage/change-your-microsoft-account-password",
+      "alsoSee": [
+        "https://support.xbox.com/en-US/help/account-profile/manage-account/compromised-account-solution"
+      ],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -52,10 +69,12 @@
       }
     },
     "recovery": {
+      "url": "https://support.xbox.com/en-US/help/account-profile/manage-account/compromised-account-solution",
       "steps": [
-        "Open the official help page",
-        "Run the Sign-in helper",
-        "If you sign in with Apple or Google, secure that account too"
+        "If you can sign in, change your password at once",
+        "If you cannot sign in, reset the password at account.live.com/password/reset",
+        "If no reset option works, choose I don’t have any of these to reach the account recovery form",
+        "Do you sign in with Apple or Google? Then protect that account too"
       ],
       "evidence": {
         "source": "https://support.xbox.com/en-US/help/account-profile/manage-account/compromised-account-solution",

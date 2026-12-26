@@ -21,6 +21,15 @@
         "text": "API keys keep working."
       },
       {
+        "kind": "connected-apps",
+        "text": "Other apps that you opened with your Claude account stay signed in. Unlink them, and log out inside each app.",
+        "evidence": {
+          "source": "https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-in-to-other-apps",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
         "kind": "other",
         "text": "You need a web browser. The iPhone and Android apps do not have this option."
       }
@@ -33,9 +42,9 @@
   },
   "passwordChange": {
     "signsOutOthers": "no-password",
-    "note": "You sign in with Google or a link sent to your email. Secure that email account first.",
+    "note": "You sign in with Google, Apple or your email address. Secure the one you use first.",
     "evidence": {
-      "source": "https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions",
+      "source": "https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account",
       "checked": "2026-12-27",
       "method": "official-docs"
     }
