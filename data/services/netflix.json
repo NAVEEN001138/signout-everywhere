@@ -10,9 +10,20 @@
     "summary": "One page signs out all devices.",
     "url": "https://www.netflix.com/ManageDevices",
     "web": [
-      "Sign in at netflix.com",
+      "Sign in at netflix.com and change your password first",
       "Open netflix.com/ManageDevices to sign out of all devices",
       "To end only some devices, use the Manage Access & Devices page instead"
+    ],
+    "limits": [
+      {
+        "kind": "current-device",
+        "text": "It signs out every device. You must sign in again with the new password everywhere.",
+        "evidence": {
+          "source": "https://help.netflix.com/en/node/18",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
     ],
     "evidence": {
       "source": "https://help.netflix.com/en/node/13243",
@@ -23,7 +34,7 @@
   },
   "passwordChange": {
     "signsOutOthers": "optional",
-    "note": "Keep Sign out all devices ticked when you save the new password.",
+    "note": "Keep Sign out all devices ticked when you save. If you sign in with a profile email, you have no password. Ask the account owner to do this.",
     "evidence": {
       "source": "https://help.netflix.com/en/node/365",
       "checked": "2026-12-27",

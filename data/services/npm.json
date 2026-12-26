@@ -8,7 +8,7 @@
   "signOutEverywhere": {
     "support": "unknown",
     "summary": "We found no official page that explains how to end other sessions.",
-    "reason": "The npm docs we read cover access tokens, two-factor authentication and recovery, but not website sessions.",
+    "reason": "The npm docs cover access tokens and command-line logins, but not website sessions. The command npm logout ends the login token of that computer everywhere.",
     "limits": [
       {
         "kind": "api-tokens",
@@ -18,11 +18,23 @@
           "checked": "2026-12-27",
           "method": "official-docs"
         }
+      },
+      {
+        "kind": "api-tokens",
+        "text": "Two-factor authentication does not stop a token that was made with Bypass 2FA. Delete those tokens too.",
+        "evidence": {
+          "source": "https://docs.npmjs.com/about-access-tokens/",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
       }
     ],
     "evidence": {
       "source": "https://docs.npmjs.com/managing-your-profile-settings/",
-      "alsoSee": ["https://docs.npmjs.com/revoking-access-tokens/"],
+      "alsoSee": [
+        "https://docs.npmjs.com/revoking-access-tokens/",
+        "https://docs.npmjs.com/cli/v11/commands/npm-logout/"
+      ],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -73,7 +85,7 @@
         "Open the sign-in page and enter your details",
         "On the two-factor page, choose Use a recovery code or request a reset"
       ],
-      "note": "Using a recovery code puts a 72-hour security hold on the account. If you lost the codes too, npm Support can try to help.",
+      "note": "A recovery code puts a 72-hour security hold on the account. If you see a hold but used no code, contact npm Support at once.",
       "evidence": {
         "source": "https://docs.npmjs.com/recovering-your-2fa-enabled-account/",
         "checked": "2026-12-27",

@@ -14,14 +14,21 @@
       "Choose your account, then Select devices to log out",
       "Select every device you want to end, then choose Log out"
     ],
+    "app": [
+      "Open your profile, then tap Menu",
+      "Tap Password and security, then Where you're logged in",
+      "Choose your account, then tap Select devices to log out",
+      "Select every device you want to end, then tap Log out"
+    ],
     "limits": [
       {
         "kind": "other",
-        "text": "Some accounts do not have this menu yet. The help page describes an older one named Login Activity."
+        "text": "Menus differ. Accounts Center may be called Meta Account settings, and some accounts still have an older menu named Login Activity."
       }
     ],
     "evidence": {
       "source": "https://help.instagram.com/2761108904184084",
+      "alsoSee": ["https://help.instagram.com/2761108904184084?cms_platform=android-app"],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -42,6 +49,7 @@
         "Tap Password and security, then Change password",
         "Pick the account and enter the new password"
       ],
+      "note": "These steps are for the phone app.",
       "evidence": {
         "source": "https://help.instagram.com/129844100551729",
         "checked": "2026-12-27",
@@ -54,14 +62,29 @@
         "In Accounts Center, choose See more, then Password and security",
         "Choose Two-factor authentication, then pick the account"
       ],
+      "note": "You can set up an authentication app only in the Instagram phone app, not on the website.",
       "evidence": {
         "source": "https://help.instagram.com/566810106808145",
         "checked": "2026-12-27",
         "method": "official-docs"
       }
     },
+    "connectedApps": {
+      "url": "https://help.instagram.com/149494825257596",
+      "steps": [
+        "In Accounts Center, remove linked accounts that you do not know",
+        "Revoke access for third-party apps that look suspicious"
+      ],
+      "note": "The official page tells you to do this, but does not give the menu path.",
+      "evidence": {
+        "source": "https://help.instagram.com/149494825257596",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
     "recovery": {
       "url": "https://www.instagram.com/hacked",
+      "note": "If your email address was changed, look for a message from security@mail.instagram.com. It may let you undo the change.",
       "evidence": {
         "source": "https://help.instagram.com/149494825257596",
         "checked": "2026-12-27",

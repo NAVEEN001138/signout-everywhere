@@ -75,6 +75,20 @@
         "method": "official-docs"
       }
     },
+    "accessTokens": {
+      "steps": [
+        "Select your avatar, then Edit profile",
+        "On the left, choose Access, then Personal access tokens",
+        "Open the menu next to a token you do not trust, then choose Revoke and confirm"
+      ],
+      "note": "Check your SSH keys as well.",
+      "evidence": {
+        "source": "https://docs.gitlab.com/user/profile/personal_access_tokens/",
+        "alsoSee": ["https://docs.gitlab.com/user/ssh/"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
     "recovery": {
       "url": "https://gitlab.com/users/sign_in",
       "steps": ["Open the sign-in page", "Choose Forgot your password?"],

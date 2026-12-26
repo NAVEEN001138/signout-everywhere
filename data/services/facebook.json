@@ -15,6 +15,25 @@
       "Choose Select devices to log out, then Select all",
       "Choose Log out, then Log out again to confirm"
     ],
+    "app": [
+      "Tap Menu, then Settings & privacy, then Settings",
+      "Tap See more in Accounts Centre, then Password and security",
+      "Tap Where you're logged in and choose your account",
+      "Tap Select devices to log out, then Select all, then Log out",
+      "Enter the code sent to your email, then tap Log out"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "On some accounts, Accounts Centre is now called Meta Account settings.",
+        "evidence": {
+          "source": "https://www.facebook.com/help/211990645501187?cms_platform=android-app",
+          "alsoSee": ["https://www.facebook.com/help/211990645501187"],
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
     "evidence": {
       "source": "https://www.facebook.com/help/211990645501187",
       "alsoSee": ["https://www.facebook.com/help/213395615347144"],
@@ -58,7 +77,7 @@
     },
     "recovery": {
       "url": "https://www.facebook.com/hacked",
-      "note": "If you can, use a device you have used for Facebook before.",
+      "note": "This works best on a phone or computer where you already used Facebook. If your email address was changed, look in the old inbox for a message with a link to reverse it.",
       "evidence": {
         "source": "https://www.facebook.com/help/203305893040179",
         "checked": "2026-12-27",
