@@ -7,27 +7,27 @@
   "categories": ["storage"],
   "signOutEverywhere": {
     "support": "partial",
-    "summary": "You can log out devices one at a time.",
+    "summary": "You can log out browsers and devices, one at a time.",
     "url": "https://www.dropbox.com/account/security",
     "web": [
       "Sign in at dropbox.com and open Settings from your avatar",
       "Open the Security tab",
-      "Under Devices, choose the trash can icon next to a device",
+      "Under Web browsers, click the X next to each session you do not know",
+      "Under Devices, click the trash can or X next to each device you do not know",
       "Choose Unlink"
     ],
     "limits": [
       {
         "kind": "other",
-        "text": "Files already copied to a computer stay on it after you log it out."
-      },
-      {
-        "kind": "other-devices",
-        "text": "The device list shows only the Dropbox desktop and mobile apps, not web browsers."
+        "text": "Files already copied to a computer stay on it after you log it out. On a paid plan, a tick box can delete them. Use it only for a lost or stolen computer."
       }
     ],
     "evidence": {
       "source": "https://help.dropbox.com/security/device-list-remote-sign-out",
-      "alsoSee": ["https://help.dropbox.com/account-access/enable-2-factor-authentication"],
+      "alsoSee": [
+        "https://help.dropbox.com/account-settings/account-settings",
+        "https://help.dropbox.com/account-access/enable-2-factor-authentication"
+      ],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -63,7 +63,21 @@
         "method": "official-docs"
       }
     },
+    "connectedApps": {
+      "url": "https://www.dropbox.com/account/connected_apps",
+      "steps": [
+        "Open Settings from your avatar, then the Apps tab",
+        "Open the arrow next to an app you do not know",
+        "Choose Disconnect"
+      ],
+      "evidence": {
+        "source": "https://help.dropbox.com/integrations/third-party-apps",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
     "recovery": {
+      "url": "https://help.dropbox.com/security/protect-account",
       "steps": [
         "Open the official help page",
         "Follow the part about being locked out",

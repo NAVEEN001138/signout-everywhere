@@ -9,9 +9,16 @@
     "support": "partial",
     "summary": "The official FAQ explains how to end a session from another device where you are signed in.",
     "app": [
-      "Open Settings, then Devices",
+      "Open Settings, then Privacy and Security, and turn on 2-Step Verification first",
+      "Go back to Settings and open Devices",
       "If you do not see Devices, open Privacy & Security, then Active Sessions",
       "Choose the session you do not know and terminate it"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "Without 2-Step Verification, anyone who controls your phone number can log in again after you end their session."
+      }
     ],
     "evidence": {
       "source": "https://telegram.org/faq",
@@ -39,7 +46,12 @@
     },
     "recovery": {
       "url": "https://telegram.org/support",
-      "note": "If your phone was stolen, ask your mobile provider to block the SIM and give you a new one with the same number.",
+      "steps": [
+        "Ask your mobile provider to block the SIM and send you a new one with the same number",
+        "When the new SIM works, log in to Telegram",
+        "Open Settings, then Devices, and end the session on the old phone"
+      ],
+      "note": "These steps are for a lost or stolen phone when you are not signed in anywhere else.",
       "evidence": {
         "source": "https://telegram.org/faq",
         "checked": "2026-12-27",

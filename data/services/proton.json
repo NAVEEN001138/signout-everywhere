@@ -28,10 +28,11 @@
     }
   },
   "passwordChange": {
-    "signsOutOthers": "unknown",
-    "note": "Proton tells you to do both: end the other sessions and change the password.",
+    "signsOutOthers": "yes",
+    "note": "Proton says this on its page about accounts that it locked for security. To be sure, also use Revoke all other sessions.",
     "evidence": {
-      "source": "https://proton.me/support/login-security-alert",
+      "source": "https://proton.me/support/compromised-account-temporarily-locked",
+      "alsoSee": ["https://proton.me/support/login-security-alert"],
       "checked": "2026-12-27",
       "method": "official-docs"
     }

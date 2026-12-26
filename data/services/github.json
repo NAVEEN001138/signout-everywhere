@@ -85,15 +85,18 @@
       }
     },
     "recovery": {
+      "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials",
       "steps": [
         "Secure the email account linked to GitHub first",
-        "Contact GitHub Support from the official help page if someone changed your sign-in details"
+        "Sign in with your password. Under More options, use a two-factor recovery code",
+        "No code? Choose Begin account or email recovery, and enter the code sent to your email",
+        "Confirm with a device you used before, an SSH key or a personal access token"
       ],
-      "note": "If you lose every two-factor method and every recovery code, GitHub cannot restore the account.",
+      "note": "This review can take a few working days. If none of these ways work, access is lost for good and GitHub Support cannot restore it.",
       "evidence": {
-        "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/preventing-unauthorized-access",
+        "source": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials",
         "alsoSee": [
-          "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials"
+          "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/preventing-unauthorized-access"
         ],
         "checked": "2026-12-27",
         "method": "official-docs"
