@@ -1,0 +1,38 @@
+name: Wrong or old information
+description: A step, link or claim does not match the official page.
+title: "[service name] "
+labels: [data]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Is the link dangerous (phishing)?** Do not use this form. Open the **Security** tab and choose **Report a vulnerability**.
+
+        Never post passwords, codes, email addresses or screenshots of your account.
+  - type: input
+    id: service
+    attributes:
+      label: Service
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Copy the step or link from the page.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official page that shows the right information
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Day you opened that page
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true

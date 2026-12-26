@@ -1,0 +1,17 @@
+name: Problem with the page or the scripts
+description: Something in the code does not work.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+      description: For a script, paste the command and its output.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Browser or Node.js version, and operating system
+    validations:
+      required: true
