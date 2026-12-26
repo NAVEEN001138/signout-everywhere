@@ -32,32 +32,72 @@ This rate is probably too low, because people and programs miss their own mistak
 
 ## Independent check
 
-**Open.** Other readers are comparing the entries with the official pages. Their numbers belong here.
+Three other AI readers, who had not written the entries, compared every claim with the official pages.
+They counted claims in smaller pieces than the second pass, so the totals differ.
 
-| Claims checked | Wrong | Corrected |
-| -------------: | ----: | --------: |
-|        not yet |       |           |
+| Reader | Claims | Compared | Could not be compared | Wrong |
+| ------ | -----: | -------: | --------------------: | ----: |
+| A      |    224 |      208 |                    16 |     0 |
+| B      |    226 |      221 |                     5 |     3 |
+| C      |    202 |      179 |                    23 |     2 |
+| Total  |    652 |      608 |                    44 |     5 |
+
+The five wrong claims, all corrected:
+
+- **GitHub**: the recovery note left out ways to get back in without a recovery code.
+- **Proton** and **Zerodha**: an official page does say what a password reset does to other sessions.
+- **PhonePe**: the terms do say that a sign-in on a new phone cuts off the old one.
+- **Claude**: sign-in with Apple was missing.
+
+The readers also reported missing warnings, unclear texts and copied wording. That gave 150 findings.
+The first reader opened the cited pages again before changing anything:
+
+| Result                                           | Findings |
+| ------------------------------------------------ | -------: |
+| Accepted                                         |      105 |
+| Accepted with changes                            |        9 |
+| Rejected                                         |        2 |
+| Could not be compared by the reader, not changed |       34 |
+
+The two rejected ones:
+
+- **Telegram**: `yes` instead of `partial`. Only the pages for developers describe an action that ends
+  all other sessions. No help page describes a button for it.
+- **PlayStation**: a note that the sign-in page moves to another Sony address. No official page that we
+  read names that address, and a warning like this can teach people to trust a fake one.
+
+### Claims that a second reader could not compare
+
+These are mostly links that refuse programs or need a sign-in. A claim stayed only if a saved copy of
+an official page supports it or names the link.
+
+**Amazon needs a person.** The first reader got the four Amazon help pages with a plain request. When
+the second reader asked, Amazon refused, with a notice about automated access. All 12 claims were
+compared again with the saved copies and match them, but no second reader has confirmed them.
+
+**No person has confirmed any of this data yet.**
 
 ## Link check
 
-`npm run links` on 2026-12-27, from one home network, 204 different links:
+`npm run links` on 2026-12-27, from one home network. After the corrections, only the 46 new links were
+requested. The table joins both runs, 246 different links:
 
-| Result      | Links | Notes                                                                              |
-| ----------- | ----: | ---------------------------------------------------------------------------------- |
-| ok          |   173 | The page answered                                                                  |
-| login       |    16 | Account settings that ask for a sign-in, as expected                               |
-| blocked     |    11 | Claude, Cloudflare, GitHub, GitLab, LinkedIn, npm, PayPal and Slack refuse scripts |
-| moved       |     1 | `accounts.snapchat.com` goes to its own sign-in page. The short address was kept   |
-| unreachable |     3 | Two Amazon help pages and one Hugging Face page dropped the connection             |
-| gone        |     0 |                                                                                    |
+| Result      | Links | Notes                                                                            |
+| ----------- | ----: | -------------------------------------------------------------------------------- |
+| ok          |   209 | The page answered                                                                |
+| login       |    20 | Account settings that ask for a sign-in, as expected                             |
+| blocked     |    13 | Claude, Cloudflare, GitHub, GitLab, npm, PayPal and Slack refuse scripts         |
+| moved       |     1 | `accounts.snapchat.com` goes to its own sign-in page. The short address was kept |
+| unreachable |     3 | Two Amazon help pages and one Hugging Face page dropped the connection           |
+| gone        |     0 |                                                                                  |
 
 A second run for Amazon and Hugging Face reached all three: two `ok`, one `login`.
 
 "ok" means only that a page answered. It does not prove that the page still says the same thing. The
-11 blocked links are unproven by this check.
+13 blocked links are unproven by this check.
 
 ## What is still weak
 
-- For 30 of 42 services, the effect of a password change is `unknown`.
+- For 28 of 42 services, the effect of a password change is `unknown`.
 - Help pages can be wrong. Only a test with a real account shows that other devices really sign out.
 - All pages were read from one country, in English.

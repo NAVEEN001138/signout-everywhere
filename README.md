@@ -9,7 +9,8 @@ worried. This project collects those steps in one place, and shows the official 
 date for every claim.
 
 **Status: 0.1.0, not released yet.** Every step was read on an official help page. None was tried
-with a real account.
+with a real account. AI readers wrote and checked the data, and no person has confirmed it yet. The
+numbers are in [docs/data-quality.md](docs/data-quality.md).
 
 ## Who it is for
 
@@ -24,9 +25,9 @@ There are 42 services in `data/services/`, one JSON file each:
 | Sign out everywhere | Services | Meaning                                                               |
 | ------------------- | -------: | --------------------------------------------------------------------- |
 | `yes`               |       20 | One documented action ends all sessions, or all others                |
-| `partial`           |       16 | Only one by one, or only some kinds of session                        |
+| `partial`           |       17 | Only one by one, or only some kinds of session                        |
 | `no`                |        0 | An official page says that it is not possible                         |
-| `unknown`           |        6 | The official pages that we read do not say. This does **not** mean no |
+| `unknown`           |        5 | The official pages that we read do not say. This does **not** mean no |
 
 Each file also says what the sign-out misses, whether a new password signs out other devices, and
 where to change the password, turn on two-step login, remove connected apps and get back in when

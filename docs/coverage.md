@@ -22,8 +22,8 @@ these pages in a normal browser and add the entry, and that is a good first cont
 
 ## Services listed as unknown
 
-Flipkart, Hugging Face, npm, PayPal, PhonePe and Vercel are in the data with `unknown`. An official
-page was read, but it did not explain how to end other sessions. Their entries still give the claims
+Flipkart, Hugging Face, npm, PayPal and Vercel are in the data with `unknown`. An official page was
+read, but it did not explain how to end other sessions. Their entries still give the claims
 that could be sourced.
 
 ## Missing parts inside entries
