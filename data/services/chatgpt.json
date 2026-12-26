@@ -22,13 +22,22 @@
     "limits": [
       {
         "kind": "delay",
-        "text": "Other devices can take up to 30 minutes to log out."
+        "text": "Allow up to half an hour before the other devices are signed out."
       },
       {
         "kind": "connected-apps",
         "text": "It does not cover connected apps, other companies' apps, or Codex CLI sessions.",
         "evidence": {
           "source": "https://help.openai.com/en/articles/20001257-managing-active-sessions-in-chatgpt",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
+        "kind": "api-tokens",
+        "text": "If you use an API key that a thief may have seen, revoke it and put a new one in your apps.",
+        "evidence": {
+          "source": "https://help.openai.com/en/articles/8485685-im-seeing-unrecognized-activity-on-my-openai-account",
           "checked": "2026-12-27",
           "method": "official-docs"
         }
@@ -55,7 +64,7 @@
   },
   "passwordChange": {
     "signsOutOthers": "yes",
-    "note": "Current sessions end within 30 minutes. If you sign in with Google or Microsoft, change that password instead.",
+    "note": "This is about an OpenAI password, and can take up to half an hour. If you sign in with Google or Microsoft, change that password and also use Log out of all devices.",
     "evidence": {
       "source": "https://help.openai.com/en/articles/8485685-im-seeing-unrecognized-activity-on-my-openai-account",
       "checked": "2026-12-27",
@@ -83,6 +92,17 @@
       ],
       "evidence": {
         "source": "https://help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "accessTokens": {
+      "steps": [
+        "Open the API keys settings of the OpenAI developer platform",
+        "Revoke each key that may have leaked, then replace it in your apps"
+      ],
+      "evidence": {
+        "source": "https://help.openai.com/en/articles/8485685-im-seeing-unrecognized-activity-on-my-openai-account",
         "checked": "2026-12-27",
         "method": "official-docs"
       }

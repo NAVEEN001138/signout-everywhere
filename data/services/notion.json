@@ -32,11 +32,26 @@
     }
   },
   "pages": {
+    "password": {
+      "steps": [
+        "Open Settings, then choose your name",
+        "Choose Change password and enter a new one",
+        "Finish the 2-step setup if Notion asks for it"
+      ],
+      "note": "If you stop before the 2-step setup is done, Notion removes the new password.",
+      "evidence": {
+        "source": "https://www.notion.com/help/account-settings",
+        "alsoSee": ["https://www.notion.com/help/two-step-verification"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
     "twoStep": {
       "steps": [
         "Open Settings, then choose your name",
         "Under Account security, add a method for 2-step verification"
       ],
+      "note": "You need a Notion password for this. It is not available if your company makes you sign in through its own login system.",
       "evidence": {
         "source": "https://www.notion.com/help/two-step-verification",
         "checked": "2026-12-27",
@@ -44,6 +59,7 @@
       }
     },
     "recovery": {
+      "url": "https://www.notion.com/help/create-delete-and-switch-workspaces",
       "steps": [
         "Open the official help page",
         "Send Notion support a message from there. They can log you out remotely"

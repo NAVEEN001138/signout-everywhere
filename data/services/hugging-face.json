@@ -18,6 +18,15 @@
           "checked": "2026-12-27",
           "method": "official-docs"
         }
+      },
+      {
+        "kind": "other",
+        "text": "Remove any passkey you do not know in your Authentication settings. A passkey signs in without your password.",
+        "evidence": {
+          "source": "https://huggingface.co/docs/hub/security-passkeys",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
       }
     ],
     "evidence": {

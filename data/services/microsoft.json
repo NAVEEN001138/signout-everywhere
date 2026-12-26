@@ -59,6 +59,7 @@
         "Choose Manage how I sign in",
         "Under Two-step verification, choose Turn on"
       ],
+      "note": "Add more than one contact method first, better three. If you lose your only one, getting back in can take 30 days, or fail.",
       "evidence": {
         "source": "https://support.microsoft.com/en-us/accounts-billing/security/how-to-use-two-step-verification-with-your-microsoft-account",
         "checked": "2026-12-27",
@@ -66,10 +67,12 @@
       }
     },
     "recovery": {
+      "url": "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account",
       "steps": [
-        "Open the official help page",
-        "Choose Start to run the sign-in helper",
-        "Scan your PC for malware before you change the password"
+        "Open the official help page and choose Start to run the sign-in helper",
+        "Scan your PC for malware before you change the password",
+        "Change or reset the password",
+        "Then check connected accounts, mail forwarding and automatic replies"
       ],
       "evidence": {
         "source": "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account",

@@ -2,7 +2,7 @@
   "$schema": "../../schema/service.schema.json",
   "id": "atlassian",
   "name": "Atlassian",
-  "covers": "Jira, Confluence, Trello and other Atlassian cloud apps that use an Atlassian account",
+  "covers": "Jira, Confluence and other Atlassian cloud apps that use an Atlassian account",
   "domains": ["atlassian.com"],
   "categories": ["developer", "work"],
   "signOutEverywhere": {
@@ -18,6 +18,18 @@
       {
         "kind": "current-device",
         "text": "The device you are using stays signed in."
+      },
+      {
+        "kind": "api-tokens",
+        "text": "API tokens are not in the device list. Revoke the ones you do not trust as well.",
+        "evidence": {
+          "source": "https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/",
+          "alsoSee": [
+            "https://support.atlassian.com/atlassian-account/docs/manage-recently-used-devices-for-your-atlassian-account/"
+          ],
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
       }
     ],
     "evidence": {
@@ -50,11 +62,28 @@
         "method": "official-docs"
       }
     },
-    "recovery": {
+    "accessTokens": {
+      "url": "https://id.atlassian.com/manage-profile/security/api-tokens",
       "steps": [
-        "If the account was locked, look for the unlock email from Atlassian",
-        "Do not unlock it if the failed logins were not yours",
-        "Contact Atlassian Support from the official page if you need help"
+        "Open the API tokens page of your Atlassian account",
+        "Choose Revoke next to a token, or Revoke all API tokens"
+      ],
+      "evidence": {
+        "source": "https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/",
+        "alsoSee": [
+          "https://support.atlassian.com/atlassian-account/docs/manage-recently-used-devices-for-your-atlassian-account/"
+        ],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://support.atlassian.com/atlassian-cloud/kb/im-locked-out-of-my-atlassian-account/",
+      "steps": [
+        "If your own failed logins locked the account, follow the unlock email from Atlassian",
+        "If the failed logins were not yours, do not unlock it. Log in as usual from your own devices",
+        "Reset your password if you are still worried",
+        "If no email arrives, contact Atlassian Support"
       ],
       "evidence": {
         "source": "https://support.atlassian.com/atlassian-cloud/kb/im-locked-out-of-my-atlassian-account/",

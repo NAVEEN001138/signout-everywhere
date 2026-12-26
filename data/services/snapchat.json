@@ -27,6 +27,15 @@
       {
         "kind": "other",
         "text": "The list does not show login details that are saved on a device."
+      },
+      {
+        "kind": "other-devices",
+        "text": "For a lost or stolen device, also open Two-Factor Authentication in My Account, tap Forget Devices and remove it.",
+        "evidence": {
+          "source": "https://help.snapchat.com/hc/en-us/articles/7012350395412-How-do-I-forget-a-linked-device-on-Snapchat",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
       }
     ],
     "evidence": {
@@ -71,8 +80,13 @@
         "Enter the phone number or email of the account",
         "Choose Forgot Password"
       ],
+      "note": "Check that the email and phone number are still yours. Look for Snapchat emails about changes, because you may be able to undo them.",
       "evidence": {
         "source": "https://help.snapchat.com/hc/en-us/articles/7012348977684-I-forgot-my-password-How-do-I-reset-it",
+        "alsoSee": [
+          "https://help.snapchat.com/hc/en-us/articles/45269894320404-I-got-a-sign-in-alert-I-didn-t-request",
+          "https://help.snapchat.com/hc/en-us/articles/7012305621908-My-account-is-compromised"
+        ],
         "checked": "2026-12-27",
         "method": "official-docs"
       }
