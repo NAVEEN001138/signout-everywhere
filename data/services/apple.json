@@ -23,7 +23,7 @@
     "limits": [
       {
         "kind": "other-devices",
-        "text": "A lost device that is still signed in can come back to the list when it next goes online."
+        "text": "If a device is lost or stolen, use Find My to turn on Lost Mode or erase it. Removing it from the list may not last: it can come back when it next goes online."
       }
     ],
     "evidence": {
@@ -63,6 +63,7 @@
         "Tap Sign-In & Security",
         "Turn on two-factor authentication"
       ],
+      "note": "At account.apple.com, the button is called Upgrade Account Security.",
       "evidence": {
         "source": "https://support.apple.com/en-us/102660",
         "checked": "2026-12-27",
@@ -70,12 +71,12 @@
       }
     },
     "connectedApps": {
-      "url": "https://account.apple.com/",
       "steps": [
-        "Sign in at account.apple.com",
-        "Open Sign-In & Security",
-        "Choose Sign in with Apple and review the apps"
+        "On an iPhone, open Settings and tap your name",
+        "Tap Sign in with Apple",
+        "Pick an app you do not know, then tap Delete and confirm"
       ],
+      "note": "This covers only apps that you sign in to with your Apple Account. You can also see the list at account.apple.com.",
       "evidence": {
         "source": "https://support.apple.com/en-us/102571",
         "checked": "2026-12-27",
@@ -84,7 +85,7 @@
     },
     "recovery": {
       "url": "https://iforgot.apple.com/",
-      "note": "Account recovery can include a waiting period.",
+      "note": "If someone changed your password, try to reset it first. If that fails, start account recovery here. It has a waiting period. Ask your mobile provider to check that nobody forwards your text messages.",
       "evidence": {
         "source": "https://support.apple.com/en-us/102560",
         "checked": "2026-12-27",

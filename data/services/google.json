@@ -16,6 +16,26 @@
       "Pick a device, then choose Sign out",
       "Repeat for every session with the same device name, and for each device you do not know"
     ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "Signing out does not undo changes in Gmail. Remove forwarding, filters and mail delegation that you did not set up, and check your recovery phone and email.",
+        "evidence": {
+          "source": "https://support.google.com/accounts/answer/6294825",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
+        "kind": "other",
+        "text": "If you saved passwords in your Google Account, change those too.",
+        "evidence": {
+          "source": "https://support.google.com/accounts/answer/6294825",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
     "evidence": {
       "source": "https://support.google.com/accounts/answer/3067630",
       "alsoSee": ["https://support.google.com/accounts/answer/6294825"],
@@ -60,7 +80,7 @@
       "steps": [
         "Open the linked apps page",
         "Choose Access to your Google Account, then pick an app",
-        "Choose See details, then Remove access"
+        "Choose See details, then Remove access, then Confirm"
       ],
       "evidence": {
         "source": "https://support.google.com/accounts/answer/13533235",
@@ -70,7 +90,7 @@
     },
     "recovery": {
       "url": "https://accounts.google.com/signin/recovery",
-      "note": "Google says it does not work with any service that claims to give account or password support.",
+      "note": "You cannot phone Google for help with signing in. Never give your password or codes to someone who offers to recover the account.",
       "evidence": {
         "source": "https://support.google.com/accounts/answer/7682439",
         "checked": "2026-12-27",

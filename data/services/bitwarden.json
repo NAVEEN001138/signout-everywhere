@@ -10,11 +10,27 @@
     "summary": "Deauthorize sessions forces a log out on all devices.",
     "web": [
       "Sign in to the Bitwarden web app",
-      "Open your account settings",
+      "Open Settings, then My account",
       "Choose Deauthorize sessions"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "Signing out does not undo what a thief has seen. If someone may have opened your vault, change the passwords stored in it."
+      },
+      {
+        "kind": "api-tokens",
+        "text": "If you use a personal API key, rotate it too.",
+        "evidence": {
+          "source": "https://bitwarden.com/help/personal-api-key/",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
     ],
     "evidence": {
       "source": "https://bitwarden.com/help/security-faqs/",
+      "alsoSee": ["https://bitwarden.com/help/twostep-faqs/"],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -35,8 +51,10 @@
         "Open Settings, then Security, then Master password",
         "Enter the old and new passwords, then choose Change master password"
       ],
+      "note": "Leave the option to rotate the encryption key off, unless you have read the Bitwarden guide about it. A mistake there can cost you data.",
       "evidence": {
         "source": "https://bitwarden.com/help/master-password/",
+        "alsoSee": ["https://bitwarden.com/help/account-encryption-key/"],
         "checked": "2026-12-27",
         "method": "official-docs"
       }
@@ -53,7 +71,13 @@
       }
     },
     "recovery": {
-      "steps": ["Open the official help page", "Try each option it lists"],
+      "url": "https://bitwarden.com/help/forgot-master-password/",
+      "steps": [
+        "On the sign-in page, check that the right server region is selected",
+        "Ask for your master password hint",
+        "Try another way in: a device that is still signed in, a passkey, or your emergency contact",
+        "At a company, ask an administrator to recover the account"
+      ],
       "note": "If none of the options work, Bitwarden cannot recover the account or its data.",
       "evidence": {
         "source": "https://bitwarden.com/help/forgot-master-password/",

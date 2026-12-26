@@ -17,6 +17,15 @@
     ],
     "limits": [
       {
+        "kind": "other",
+        "text": "Signing out does not undo changes in Yahoo Mail. Check forwarding, filters and the reply-to address, and check your recovery email and phone.",
+        "evidence": {
+          "source": "https://help.yahoo.com/kb/account/recognize-hacked-yahoo-mail-account-sln2090.html",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
         "kind": "connected-apps",
         "text": "App passwords keep working after you change your main password. Delete each one you do not need.",
         "evidence": {
@@ -49,6 +58,7 @@
         "Under Ways of signing in, choose Password",
         "Enter the new password, then choose Continue"
       ],
+      "note": "If you see no Password option, Account Key may be on. Turn it off first.",
       "evidence": {
         "source": "https://help.yahoo.com/kb/account/reset-yahoo-password-sln27051.html",
         "checked": "2026-12-27",
@@ -61,6 +71,7 @@
         "Sign in to the Account security page",
         "Under Ways of signing in, choose 2-step verification"
       ],
+      "note": "If the option is missing, create a Yahoo password first.",
       "evidence": {
         "source": "https://help.yahoo.com/kb/account/two-step-verification-sln5013.html",
         "checked": "2026-12-27",
