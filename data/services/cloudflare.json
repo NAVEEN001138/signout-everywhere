@@ -15,10 +15,6 @@
     ],
     "limits": [
       {
-        "kind": "current-device",
-        "text": "You cannot revoke the session you are using."
-      },
-      {
         "kind": "api-tokens",
         "text": "API keys and tokens are a separate step. Change them too.",
         "evidence": {
@@ -26,6 +22,19 @@
           "checked": "2026-12-27",
           "method": "official-docs"
         }
+      },
+      {
+        "kind": "other",
+        "text": "Open Audit Logs, look for changes you did not make, and undo them.",
+        "evidence": {
+          "source": "https://developers.cloudflare.com/fundamentals/account/account-security/secure-a-compromised-account/",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
+        "kind": "current-device",
+        "text": "You cannot revoke the session you are using."
       }
     ],
     "evidence": {
@@ -60,15 +69,30 @@
         "Open My Profile in the dashboard, then Authentication",
         "Add an app or security key, or enable email codes"
       ],
+      "note": "Verify your email address first, or you may lock yourself out. Save the backup codes.",
       "evidence": {
         "source": "https://developers.cloudflare.com/fundamentals/user-profiles/2fa/",
         "checked": "2026-12-27",
         "method": "official-docs"
       }
     },
+    "accessTokens": {
+      "url": "https://dash.cloudflare.com/profile/api-tokens",
+      "steps": [
+        "For tokens, open My Profile, then API Tokens",
+        "Next to a token, choose the three dots, then Roll, then Confirm",
+        "For API keys, open Settings, then API credentials, then API keys",
+        "Find your key and choose Change"
+      ],
+      "evidence": {
+        "source": "https://developers.cloudflare.com/fundamentals/account/account-security/secure-a-compromised-account/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
     "recovery": {
       "url": "https://dash.cloudflare.com/account-recovery",
-      "note": "If you cannot open the email address you sign in with, use dash.cloudflare.com/login-help instead.",
+      "note": "For a lost two-step device, or a forgotten password or sign-in email. Removing old two-step methods can take days. If you cannot open your email, use dash.cloudflare.com/login-help instead.",
       "evidence": {
         "source": "https://developers.cloudflare.com/fundamentals/user-profiles/account-recovery/",
         "checked": "2026-12-27",

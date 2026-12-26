@@ -68,19 +68,22 @@
       }
     },
     "connectedApps": {
+      "url": "https://www.linkedin.com/psettings/permitted-services",
       "steps": [
-        "Open Settings & Privacy, then Account preferences",
-        "Go to Partners & services",
-        "Choose Change next to a third party to see what is connected"
+        "Click the Me icon, then Settings & Privacy",
+        "Open Data privacy",
+        "Under Other applications, choose Change next to Permitted Services",
+        "Choose Remove next to each service you do not know"
       ],
       "evidence": {
-        "source": "https://www.linkedin.com/help/linkedin/answer/a1342354",
+        "source": "https://www.linkedin.com/help/linkedin/answer/a519947/third-party-applications-data-use",
         "checked": "2026-12-27",
         "method": "official-docs"
       }
     },
     "recovery": {
-      "url": "https://www.linkedin.com/uas/request-password-reset",
+      "url": "https://www.linkedin.com/help/linkedin/ask/TS-RHA",
+      "note": "Use this form if you cannot get in, or if you think someone else has access. If you only forgot the password, use www.linkedin.com/uas/request-password-reset instead.",
       "evidence": {
         "source": "https://www.linkedin.com/help/linkedin/answer/a1340402",
         "checked": "2026-12-27",

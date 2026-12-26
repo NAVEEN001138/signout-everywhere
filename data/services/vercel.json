@@ -28,14 +28,26 @@
   "pages": {
     "twoStep": {
       "url": "https://vercel.com/account/settings/authentication",
+      "note": "Save the recovery codes when you set this up.",
       "evidence": {
         "source": "https://vercel.com/docs/two-factor-authentication",
         "checked": "2026-12-27",
         "method": "official-docs"
       }
     },
+    "accessTokens": {
+      "url": "https://vercel.com/account/tokens",
+      "steps": ["Open the Account Tokens page", "Delete each token you do not know"],
+      "note": "The pages we read do not say whether signing out affects tokens.",
+      "evidence": {
+        "source": "https://vercel.com/docs/accounts/access-tokens",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
     "recovery": {
       "url": "https://vercel.com/accountrecovery",
+      "note": "First try a connected Git provider, a passkey or another verified email address. Use this form if none of them work.",
       "evidence": {
         "source": "https://vercel.com/docs/accounts",
         "checked": "2026-12-27",

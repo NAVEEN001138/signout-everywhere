@@ -3,7 +3,7 @@
   "id": "zoom",
   "name": "Zoom",
   "covers": "Zoom accounts",
-  "domains": ["zoom.com"],
+  "domains": ["zoom.com", "zoom.us"],
   "categories": ["work"],
   "signOutEverywhere": {
     "support": "yes",
@@ -13,8 +13,19 @@
       "Go to Where you're logged in",
       "Choose Sign me out of all sessions, then Sign out"
     ],
+    "app": [
+      "Tap your profile picture, then My Profile",
+      "Tap Where you're logged in",
+      "Tap Sign Out All Sessions, then Sign out"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "Signing out does not end meetings that are already running, or take back anything shared in them."
+      }
+    ],
     "evidence": {
-      "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060639",
+      "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077145",
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -34,6 +45,7 @@
         "Sign in to the Zoom web portal and open your profile",
         "In the Sign In section, choose Edit next to Sign-In Password"
       ],
+      "note": "Not available if you sign in with single sign-on.",
       "evidence": {
         "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060639",
         "checked": "2026-12-27",
@@ -47,6 +59,15 @@
       ],
       "evidence": {
         "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060639",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://zoom.us/forgot_password",
+      "note": "Only for people who sign in with an email address and password. If you sign in with Google, Apple or Facebook, reset the password there.",
+      "evidence": {
+        "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061483",
         "checked": "2026-12-27",
         "method": "official-docs"
       }

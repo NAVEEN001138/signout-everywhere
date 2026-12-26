@@ -16,6 +16,10 @@
     ],
     "limits": [
       {
+        "kind": "other",
+        "text": "If you use several workspaces, check the account page of each one. The help page does not say that one sign-out covers them all."
+      },
+      {
         "kind": "current-device",
         "text": "The session you are using stays signed in."
       }
@@ -36,6 +40,21 @@
     }
   },
   "pages": {
+    "password": {
+      "url": "https://my.slack.com/account",
+      "steps": [
+        "Open your Slack account settings on a computer",
+        "Next to Password, choose Expand",
+        "Choose Reset your password by email, then open the link in the email"
+      ],
+      "note": "You will not see this option if your company requires single sign-on.",
+      "evidence": {
+        "source": "https://slack.com/help/articles/201909068-Reset-your-password",
+        "alsoSee": ["https://slack.com/help/articles/214613347-Sign-out-of-Slack"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
     "twoStep": {
       "url": "https://my.slack.com/account/settings",
       "steps": [
@@ -43,6 +62,7 @@
         "Next to Two-factor authentication, choose Expand",
         "Choose Set up two-factor authentication"
       ],
+      "note": "Set this up separately in each workspace.",
       "evidence": {
         "source": "https://slack.com/help/articles/204509068-Set-up-two-factor-authentication",
         "checked": "2026-12-27",
@@ -55,6 +75,7 @@
         "Open the Slack sign-in page",
         "Enter your email address and use the code Slack sends you"
       ],
+      "note": "You need access to your email inbox. If you lost it, ask a workspace owner or admin to change the email address on your account.",
       "evidence": {
         "source": "https://slack.com/help/articles/201909068-Reset-your-password",
         "checked": "2026-12-27",
