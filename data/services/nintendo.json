@@ -15,6 +15,30 @@
       "Next to Sign-in history, choose View",
       "Choose Sign out from all devices, then Sign out"
     ],
+    "limits": [
+      {
+        "kind": "connected-apps",
+        "text": "Secure any Google, Apple or Nintendo Network account that is linked to it, or unlink it. The intruder may have come in that way.",
+        "evidence": {
+          "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/47194/~/nintendo-account-recovery-process",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
+        "kind": "other",
+        "text": "Remove saved cards and PayPal from the account.",
+        "evidence": {
+          "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/47194/~/nintendo-account-recovery-process",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
+        "kind": "other-devices",
+        "text": "The sign-in history covers the last 30 days."
+      }
+    ],
     "evidence": {
       "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/63175/~/how-to-view-nintendo-account-sign-in-history",
       "alsoSee": [
@@ -26,7 +50,7 @@
   },
   "passwordChange": {
     "signsOutOthers": "unknown",
-    "note": "Nintendo lists the password change and the sign-out as two separate steps. Do both.",
+    "note": "Nintendo lists these as two separate steps. Change the password first, then sign out all devices.",
     "evidence": {
       "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/47194/~/nintendo-account-recovery-process",
       "checked": "2026-12-27",
@@ -61,9 +85,18 @@
       }
     },
     "recovery": {
-      "steps": ["Open the official recovery page", "Follow the part that matches your problem"],
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15991",
+      "steps": [
+        "On the Nintendo sign-in page, choose Forgot your password?",
+        "Enter the email address of your Nintendo Account, then choose Submit",
+        "Open the link in the email and set a new password"
+      ],
+      "note": "If you cannot open that email address, contact Nintendo from the linked page.",
       "evidence": {
-        "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/47194/~/nintendo-account-recovery-process",
+        "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15991",
+        "alsoSee": [
+          "https://en-americas-support.nintendo.com/app/answers/detail/a_id/47194/~/nintendo-account-recovery-process"
+        ],
         "checked": "2026-12-27",
         "method": "official-docs"
       }

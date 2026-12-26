@@ -17,9 +17,12 @@
     "limits": [
       {
         "kind": "other-devices",
-        "text": "PlayStation also tells you to deactivate your consoles after you sign out.",
+        "text": "If your console was stolen, also deactivate your consoles. You can do this only once every six months.",
         "evidence": {
           "source": "https://www.playstation.com/en-us/support/store/unauthorised-payment-compromised-account/",
+          "alsoSee": [
+            "https://www.playstation.com/en-us/support/account/deactivate-playstation-console/"
+          ],
           "checked": "2026-12-27",
           "method": "official-docs"
         }
@@ -33,7 +36,7 @@
   },
   "passwordChange": {
     "signsOutOthers": "yes",
-    "note": "PlayStation says to change your password to sign out consoles you cannot reach.",
+    "note": "PlayStation says this about consoles. It does not mention phones, browsers or apps, so use Sign Out on All Devices as well.",
     "evidence": {
       "source": "https://www.playstation.com/en-us/support/account/deactivate-playstation-console/",
       "checked": "2026-12-27",

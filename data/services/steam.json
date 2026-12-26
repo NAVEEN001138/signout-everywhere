@@ -14,6 +14,12 @@
       "Look for devices you do not know",
       "Choose Sign out everywhere"
     ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "Signing out is not enough. Steam also tells you to change your password, secure your email account and scan your computer for malware."
+      }
+    ],
     "evidence": {
       "source": "https://help.steampowered.com/en/faqs/view/6639-EB3C-EC79-FF60",
       "checked": "2026-12-27",
@@ -45,9 +51,10 @@
     "twoStep": {
       "steps": [
         "Open Steam on your computer, then Settings",
-        "Open Security, then Manage Steam Guard"
+        "Open Security, then Manage Steam Guard",
+        "Choose to get codes by email, or set up the Steam mobile app"
       ],
-      "note": "Steam calls this Steam Guard.",
+      "note": "Steam calls this Steam Guard. Your email address must be verified first.",
       "evidence": {
         "source": "https://help.steampowered.com/en/faqs/view/06B0-26E6-2CF8-254C",
         "checked": "2026-12-27",
@@ -55,7 +62,7 @@
       }
     },
     "recovery": {
-      "url": "https://help.steampowered.com/",
+      "url": "https://help.steampowered.com/wizard/HelpWithLogin",
       "note": "When Steam asks for an email address, enter yours, even if someone changed the address on the account.",
       "evidence": {
         "source": "https://help.steampowered.com/en/faqs/view/0A94-F308-34A5-1988",
