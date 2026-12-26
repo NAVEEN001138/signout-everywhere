@@ -1,0 +1,92 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "yahoo",
+  "name": "Yahoo",
+  "covers": "Yahoo Mail and other Yahoo services",
+  "domains": ["yahoo.com"],
+  "categories": ["email", "identity"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can sign out devices one at a time.",
+    "url": "https://login.yahoo.com/account/security",
+    "web": [
+      "Sign in to the Account security page",
+      "Find Current sign-ins",
+      "Choose a device you do not know",
+      "Choose Sign out"
+    ],
+    "limits": [
+      {
+        "kind": "connected-apps",
+        "text": "App passwords keep working after you change your main password. Delete each one you do not need.",
+        "evidence": {
+          "source": "https://help.yahoo.com/kb/account/generate-manage-third-party-passwords-sln15241.html",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
+    "evidence": {
+      "source": "https://help.yahoo.com/kb/account/find-remove-unusual-activity-yahoo-account-sln2073.html",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://help.yahoo.com/kb/account/reset-yahoo-password-sln27051.html",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://login.yahoo.com/account/security",
+      "steps": [
+        "Sign in to the Account security page",
+        "Under Ways of signing in, choose Password",
+        "Enter the new password, then choose Continue"
+      ],
+      "evidence": {
+        "source": "https://help.yahoo.com/kb/account/reset-yahoo-password-sln27051.html",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "url": "https://login.yahoo.com/account/security",
+      "steps": [
+        "Sign in to the Account security page",
+        "Under Ways of signing in, choose 2-step verification"
+      ],
+      "evidence": {
+        "source": "https://help.yahoo.com/kb/account/two-step-verification-sln5013.html",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "url": "https://login.yahoo.com/account/security",
+      "steps": [
+        "Sign in to the Account security page",
+        "Under External connections, choose App passwords",
+        "Pick the app, then choose Delete app password"
+      ],
+      "evidence": {
+        "source": "https://help.yahoo.com/kb/account/find-remove-unusual-activity-yahoo-account-sln2073.html",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://login.yahoo.com/forgot",
+      "evidence": {
+        "source": "https://help.yahoo.com/kb/account/reset-yahoo-password-sln27051.html",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

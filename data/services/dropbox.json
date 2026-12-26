@@ -1,0 +1,79 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "dropbox",
+  "name": "Dropbox",
+  "covers": "Dropbox accounts",
+  "domains": ["dropbox.com"],
+  "categories": ["storage"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can log out devices one at a time.",
+    "url": "https://www.dropbox.com/account/security",
+    "web": [
+      "Sign in at dropbox.com and open Settings from your avatar",
+      "Open the Security tab",
+      "Under Devices, choose the trash can icon next to a device",
+      "Choose Unlink"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "Files already copied to a computer stay on it after you log it out."
+      },
+      {
+        "kind": "other-devices",
+        "text": "The device list shows only the Dropbox desktop and mobile apps, not web browsers."
+      }
+    ],
+    "evidence": {
+      "source": "https://help.dropbox.com/security/device-list-remote-sign-out",
+      "alsoSee": ["https://help.dropbox.com/account-access/enable-2-factor-authentication"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "Dropbox lists the password change and logging out devices as separate steps. Do both.",
+    "evidence": {
+      "source": "https://help.dropbox.com/security/protect-account",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://www.dropbox.com/account#security",
+      "evidence": {
+        "source": "https://help.dropbox.com/security/protect-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "url": "https://www.dropbox.com/account/security",
+      "steps": [
+        "Open Settings from your avatar, then the Security tab",
+        "Turn on 2-factor authentication"
+      ],
+      "evidence": {
+        "source": "https://help.dropbox.com/account-access/enable-2-factor-authentication",
+        "alsoSee": ["https://help.dropbox.com/security/device-list-remote-sign-out"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": [
+        "Open the official help page",
+        "Follow the part about being locked out",
+        "Contact Dropbox support if that does not work"
+      ],
+      "evidence": {
+        "source": "https://help.dropbox.com/security/protect-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

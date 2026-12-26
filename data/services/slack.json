@@ -1,0 +1,65 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "slack",
+  "name": "Slack",
+  "covers": "Slack workspaces",
+  "domains": ["slack.com"],
+  "categories": ["work", "chat"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One option signs out all other sessions.",
+    "url": "https://my.slack.com/account",
+    "web": [
+      "Open your Slack account settings on a computer",
+      "Choose Sign out of all other sessions",
+      "Follow the prompts"
+    ],
+    "limits": [
+      {
+        "kind": "current-device",
+        "text": "The session you are using stays signed in."
+      }
+    ],
+    "evidence": {
+      "source": "https://slack.com/help/articles/214613347-Sign-out-of-Slack",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other sessions.",
+    "evidence": {
+      "source": "https://slack.com/help/articles/201909068-Reset-your-password",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "twoStep": {
+      "url": "https://my.slack.com/account/settings",
+      "steps": [
+        "Open your Slack account page",
+        "Next to Two-factor authentication, choose Expand",
+        "Choose Set up two-factor authentication"
+      ],
+      "evidence": {
+        "source": "https://slack.com/help/articles/204509068-Set-up-two-factor-authentication",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://slack.com/signin",
+      "steps": [
+        "Open the Slack sign-in page",
+        "Enter your email address and use the code Slack sends you"
+      ],
+      "evidence": {
+        "source": "https://slack.com/help/articles/201909068-Reset-your-password",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "spotify",
+  "name": "Spotify",
+  "covers": "Spotify accounts",
+  "domains": ["spotify.com"],
+  "categories": ["streaming"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button logs out phones, tablets, computers and the web player.",
+    "url": "https://www.spotify.com/account/sign-out-everywhere/",
+    "web": [
+      "Open your Spotify account page",
+      "Under Security and privacy, choose Sign out everywhere",
+      "On the next page, choose Sign out everywhere again"
+    ],
+    "limits": [
+      {
+        "kind": "delay",
+        "text": "It can take up to 1 hour to finish.",
+        "evidence": {
+          "source": "https://support.spotify.com/us/article/hacked-account-help/",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
+        "kind": "connected-apps",
+        "text": "Speakers, games consoles and TVs stay connected. Remove them on the apps page."
+      }
+    ],
+    "evidence": {
+      "source": "https://support.spotify.com/us/article/protect-your-account/",
+      "alsoSee": ["https://support.spotify.com/us/article/how-to-log-out/"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://support.spotify.com/us/article/reset-password/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://www.spotify.com/account/login-methods-v2/password/",
+      "evidence": {
+        "source": "https://support.spotify.com/us/article/reset-password/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "url": "https://www.spotify.com/account/apps/",
+      "steps": ["Open Manage apps", "Choose Remove Access next to each app"],
+      "evidence": {
+        "source": "https://support.spotify.com/us/article/hacked-account-help/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://support.spotify.com/contact-spotify-anonymous/",
+      "note": "If you only forgot the password, use the password reset page instead.",
+      "evidence": {
+        "source": "https://support.spotify.com/us/article/hacked-account-help/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

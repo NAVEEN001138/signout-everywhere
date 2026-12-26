@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "nintendo",
+  "name": "Nintendo Account",
+  "covers": "Nintendo Switch, Nintendo eShop and other Nintendo services",
+  "domains": ["nintendo.com"],
+  "categories": ["gaming"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button signs out all devices in your sign-in history.",
+    "url": "https://accounts.nintendo.com/",
+    "web": [
+      "Sign in at accounts.nintendo.com",
+      "Open Sign-in and security settings",
+      "Next to Sign-in history, choose View",
+      "Choose Sign out from all devices, then Sign out"
+    ],
+    "evidence": {
+      "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/63175/~/how-to-view-nintendo-account-sign-in-history",
+      "alsoSee": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/47194/~/nintendo-account-recovery-process"
+      ],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "Nintendo lists the password change and the sign-out as two separate steps. Do both.",
+    "evidence": {
+      "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/47194/~/nintendo-account-recovery-process",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://accounts.nintendo.com/",
+      "steps": [
+        "Sign in at accounts.nintendo.com",
+        "Open Sign-in and security settings",
+        "In the Password section, choose Edit"
+      ],
+      "evidence": {
+        "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15988",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "url": "https://accounts.nintendo.com/",
+      "steps": [
+        "Sign in at accounts.nintendo.com",
+        "Open Sign-in and security settings, then 2-Step Verification",
+        "Choose Edit, then 2-Step Verification setup"
+      ],
+      "evidence": {
+        "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/27496",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": ["Open the official recovery page", "Follow the part that matches your problem"],
+      "evidence": {
+        "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/47194/~/nintendo-account-recovery-process",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

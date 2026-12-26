@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "telegram",
+  "name": "Telegram",
+  "covers": "Telegram accounts",
+  "domains": ["telegram.org"],
+  "categories": ["chat"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "The official FAQ explains how to end a session from another device where you are signed in.",
+    "app": [
+      "Open Settings, then Devices",
+      "If you do not see Devices, open Privacy & Security, then Active Sessions",
+      "Choose the session you do not know and terminate it"
+    ],
+    "evidence": {
+      "source": "https://telegram.org/faq",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The FAQ does not say whether adding or changing the two-step password ends other sessions.",
+    "evidence": {
+      "source": "https://telegram.org/faq",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "twoStep": {
+      "steps": ["Open Settings, then Privacy and Security", "Choose 2-Step Verification"],
+      "evidence": {
+        "source": "https://telegram.org/faq",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://telegram.org/support",
+      "note": "If your phone was stolen, ask your mobile provider to block the SIM and give you a new one with the same number.",
+      "evidence": {
+        "source": "https://telegram.org/faq",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

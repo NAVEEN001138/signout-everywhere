@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "gitlab",
+  "name": "GitLab",
+  "covers": "GitLab.com accounts. Self-managed sites use their own address",
+  "domains": ["gitlab.com"],
+  "categories": ["developer"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can revoke sessions one at a time.",
+    "web": [
+      "Select your avatar, then Edit profile",
+      "On the left, choose Access, then Active sessions",
+      "Choose Revoke next to each session you do not know"
+    ],
+    "limits": [
+      {
+        "kind": "current-device",
+        "text": "You cannot revoke the session you are using."
+      },
+      {
+        "kind": "other",
+        "text": "Revoking any session also cancels Remember me on all your devices."
+      }
+    ],
+    "evidence": {
+      "source": "https://docs.gitlab.com/user/profile/active_sessions/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://docs.gitlab.com/user/profile/user_passwords/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "steps": [
+        "Select your avatar, then Edit profile",
+        "On the left, choose Access, then Password and authentication",
+        "Choose Change password"
+      ],
+      "evidence": {
+        "source": "https://docs.gitlab.com/user/profile/user_passwords/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Select your avatar, then Edit profile",
+        "On the left, choose Access, then Password and authentication",
+        "Choose Register authenticator"
+      ],
+      "evidence": {
+        "source": "https://docs.gitlab.com/user/profile/account/two_factor_authentication/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "steps": [
+        "Select your avatar, then Edit profile",
+        "On the left, choose Access, then Applications",
+        "Under Authorized applications, choose Revoke"
+      ],
+      "evidence": {
+        "source": "https://docs.gitlab.com/integration/oauth_provider/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://gitlab.com/users/sign_in",
+      "steps": ["Open the sign-in page", "Choose Forgot your password?"],
+      "evidence": {
+        "source": "https://docs.gitlab.com/user/profile/user_passwords/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

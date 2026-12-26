@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "playstation",
+  "name": "PlayStation",
+  "covers": "PlayStation Network accounts",
+  "domains": ["playstation.com"],
+  "categories": ["gaming"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button in Account Management signs out all devices.",
+    "url": "https://www.playstation.com/acct/management",
+    "web": [
+      "Sign in to Account Management",
+      "Choose Security on the left",
+      "Choose Sign Out on All Devices at the bottom"
+    ],
+    "limits": [
+      {
+        "kind": "other-devices",
+        "text": "PlayStation also tells you to deactivate your consoles after you sign out.",
+        "evidence": {
+          "source": "https://www.playstation.com/en-us/support/store/unauthorised-payment-compromised-account/",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
+    "evidence": {
+      "source": "https://www.playstation.com/en-us/support/account/sign-in/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "yes",
+    "note": "PlayStation says to change your password to sign out consoles you cannot reach.",
+    "evidence": {
+      "source": "https://www.playstation.com/en-us/support/account/deactivate-playstation-console/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "recovery": {
+      "steps": [
+        "On the PlayStation sign-in page, choose Trouble Signing In?",
+        "Choose Recover Your Account",
+        "If you cannot open your email, or someone changed your sign-in details, use the Online Assistant on the official help page"
+      ],
+      "evidence": {
+        "source": "https://www.playstation.com/en-us/support/account/recover-account/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

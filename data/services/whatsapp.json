@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "whatsapp",
+  "name": "WhatsApp",
+  "covers": "WhatsApp accounts and linked devices",
+  "domains": ["whatsapp.com"],
+  "categories": ["chat"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can log out each linked device from your main phone.",
+    "app": [
+      "Open WhatsApp on your main phone",
+      "Open Linked devices (on an iPhone, look in Settings)",
+      "Tap a device, then tap Log out",
+      "Repeat for every linked device"
+    ],
+    "limits": [
+      {
+        "kind": "other-devices",
+        "text": "You cannot log out the main phone from WhatsApp Web or Desktop. Registering your number again with the 6-digit code logs out every device.",
+        "evidence": {
+          "source": "https://faq.whatsapp.com/1428782138011916/",
+          "alsoSee": ["https://faq.whatsapp.com/1131652977717250"],
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
+    "evidence": {
+      "source": "https://faq.whatsapp.com/834124628020911/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "no",
+    "note": "WhatsApp says a password change does not remove another person. Registering your number again does.",
+    "evidence": {
+      "source": "https://faq.whatsapp.com/1131652977717250",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "recovery": {
+      "steps": [
+        "On your phone, open WhatsApp and tap Log back in",
+        "Enter your phone number",
+        "Enter the 6-digit code that WhatsApp sends you",
+        "If it asks for a PIN you do not know, wait 7 days and try again"
+      ],
+      "note": "Never give the 6-digit code to anyone.",
+      "evidence": {
+        "source": "https://faq.whatsapp.com/1131652977717250",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

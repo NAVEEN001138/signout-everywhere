@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "phonepe",
+  "name": "PhonePe",
+  "covers": "PhonePe accounts",
+  "domains": ["phonepe.com"],
+  "categories": ["money"],
+  "regions": ["IN"],
+  "signOutEverywhere": {
+    "support": "unknown",
+    "summary": "PhonePe explains how to have a lost account blocked, but not how to sign out other devices.",
+    "reason": "The official article we read covers blocking an account through support. It does not describe a sign-out option.",
+    "evidence": {
+      "source": "https://www.phonepe.com/blog/trust-and-safety/lost-your-phone-heres-what-you-need-to-do-to-safeguard-your-savings/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official article we read does not cover this.",
+    "evidence": {
+      "source": "https://www.phonepe.com/blog/trust-and-safety/lost-your-phone-heres-what-you-need-to-do-to-safeguard-your-savings/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "recovery": {
+      "url": "https://support.phonepe.com/",
+      "steps": [
+        "Open the PhonePe support site",
+        "Report the lost phone and ask them to block the account"
+      ],
+      "evidence": {
+        "source": "https://www.phonepe.com/blog/trust-and-safety/lost-your-phone-heres-what-you-need-to-do-to-safeguard-your-savings/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

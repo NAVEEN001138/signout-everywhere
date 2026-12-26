@@ -1,0 +1,95 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "apple",
+  "name": "Apple Account",
+  "covers": "iPhone, iPad, Mac, iCloud, App Store and other Apple services",
+  "domains": ["apple.com"],
+  "categories": ["email", "identity", "storage"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can remove devices one at a time, on the web or on an Apple device.",
+    "url": "https://account.apple.com/",
+    "web": [
+      "Sign in at account.apple.com",
+      "Choose Devices",
+      "Choose a device you do not know",
+      "Choose Remove from Account and confirm"
+    ],
+    "app": [
+      "On an iPhone or iPad, open Settings and tap your name",
+      "Scroll to the list of devices and tap one",
+      "Tap Remove from Account and confirm"
+    ],
+    "limits": [
+      {
+        "kind": "other-devices",
+        "text": "A lost device that is still signed in can come back to the list when it next goes online."
+      }
+    ],
+    "evidence": {
+      "source": "https://support.apple.com/en-us/102649",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "optional",
+    "note": "On an iPhone or iPad with other devices signed in, choose Remove Other Devices when asked. Keep All Devices Signed In leaves them connected.",
+    "evidence": {
+      "source": "https://support.apple.com/en-us/101567",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://account.apple.com/",
+      "steps": [
+        "On an iPhone or iPad, open Settings and tap your name",
+        "Tap Sign-In & Security",
+        "Tap Change Password"
+      ],
+      "note": "You may have to wait one hour if a security delay applies.",
+      "evidence": {
+        "source": "https://support.apple.com/en-us/101567",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "url": "https://account.apple.com/",
+      "steps": [
+        "On an iPhone or iPad, open Settings and tap your name",
+        "Tap Sign-In & Security",
+        "Turn on two-factor authentication"
+      ],
+      "evidence": {
+        "source": "https://support.apple.com/en-us/102660",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "url": "https://account.apple.com/",
+      "steps": [
+        "Sign in at account.apple.com",
+        "Open Sign-In & Security",
+        "Choose Sign in with Apple and review the apps"
+      ],
+      "evidence": {
+        "source": "https://support.apple.com/en-us/102571",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://iforgot.apple.com/",
+      "note": "Account recovery can include a waiting period.",
+      "evidence": {
+        "source": "https://support.apple.com/en-us/102560",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

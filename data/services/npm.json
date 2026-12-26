@@ -1,0 +1,84 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "npm",
+  "name": "npm",
+  "covers": "npmjs.com accounts",
+  "domains": ["npmjs.com"],
+  "categories": ["developer"],
+  "signOutEverywhere": {
+    "support": "unknown",
+    "summary": "We found no official page that explains how to end other sessions.",
+    "reason": "The npm docs we read cover access tokens, two-factor authentication and recovery, but not website sessions.",
+    "limits": [
+      {
+        "kind": "api-tokens",
+        "text": "Delete access tokens you do not know. A deleted token can keep working for up to an hour in some cases.",
+        "evidence": {
+          "source": "https://docs.npmjs.com/revoking-access-tokens/",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
+    "evidence": {
+      "source": "https://docs.npmjs.com/managing-your-profile-settings/",
+      "alsoSee": ["https://docs.npmjs.com/revoking-access-tokens/"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official pages we read do not say what happens to other sessions.",
+    "evidence": {
+      "source": "https://docs.npmjs.com/managing-your-profile-settings/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://www.npmjs.com/forgot",
+      "evidence": {
+        "source": "https://docs.npmjs.com/cli/v11/commands/npm-login/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Sign in at npmjs.com and click your profile picture, then Account",
+        "Under Two-Factor Authentication, choose Enable 2FA"
+      ],
+      "evidence": {
+        "source": "https://docs.npmjs.com/configuring-two-factor-authentication/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "accessTokens": {
+      "steps": [
+        "Click your profile picture, then Access Tokens",
+        "Find each token you do not know and delete it"
+      ],
+      "evidence": {
+        "source": "https://docs.npmjs.com/revoking-access-tokens/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://www.npmjs.com/login",
+      "steps": [
+        "Open the sign-in page and enter your details",
+        "On the two-factor page, choose Use a recovery code or request a reset"
+      ],
+      "note": "Using a recovery code puts a 72-hour security hold on the account. If you lost the codes too, npm Support can try to help.",
+      "evidence": {
+        "source": "https://docs.npmjs.com/recovering-your-2fa-enabled-account/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

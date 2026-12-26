@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "zoho",
+  "name": "Zoho",
+  "covers": "Zoho Mail and other Zoho apps",
+  "domains": ["zoho.com"],
+  "categories": ["email", "work"],
+  "regions": ["IN"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can end sessions one at a time.",
+    "url": "https://accounts.zoho.com/",
+    "web": [
+      "Sign in at accounts.zoho.com",
+      "Choose Security, then Device Sign-ins",
+      "Choose a device, then remove the browser session",
+      "Also look under Sessions, then Active Sessions"
+    ],
+    "evidence": {
+      "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/securing-your-zoho-account",
+      "alsoSee": [
+        "https://help.zoho.com/portal/en/kb/accounts/faqs-troubleshooting/faqs/security/articles/i-forgot-to-sign-out-from-my-zoho-account-while-using-a-public-computer-what-should-i-do"
+      ],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "optional",
+    "note": "After the change, Zoho asks if you want to end your active sessions. Choose Terminate.",
+    "evidence": {
+      "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/securing-your-zoho-account",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://accounts.zoho.com/",
+      "steps": ["Sign in at accounts.zoho.com", "Choose Security, then Change Password"],
+      "evidence": {
+        "source": "https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/securing-your-zoho-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

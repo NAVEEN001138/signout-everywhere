@@ -1,0 +1,75 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "twitch",
+  "name": "Twitch",
+  "covers": "Twitch accounts",
+  "domains": ["twitch.tv"],
+  "categories": ["gaming", "streaming"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "Sign Out Everywhere logs you out in every place, including third-party apps.",
+    "url": "https://www.twitch.tv/settings/security",
+    "web": ["Open your Twitch security settings", "Choose Sign Out Everywhere"],
+    "evidence": {
+      "source": "https://help.twitch.tv/s/article/account-hacked?language=en_US",
+      "alsoSee": ["https://help.twitch.tv/s/article/twitch-account-settings?language=en_US"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official pages we read do not say what happens to other devices.",
+    "evidence": {
+      "source": "https://help.twitch.tv/s/article/twitch-account-settings?language=en_US",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://www.twitch.tv/settings/security",
+      "steps": ["Open your Twitch security settings", "Choose Change Password"],
+      "evidence": {
+        "source": "https://help.twitch.tv/s/article/account-hacked?language=en_US",
+        "alsoSee": ["https://help.twitch.tv/s/article/twitch-account-settings?language=en_US"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "url": "https://www.twitch.tv/settings/security",
+      "steps": [
+        "Open Security and Privacy settings",
+        "Choose Set Up Two-Factor Authentication, then Enable 2FA"
+      ],
+      "note": "Turning this on logs you out on every other device.",
+      "evidence": {
+        "source": "https://help.twitch.tv/s/article/two-factor-authentication?language=en_US",
+        "alsoSee": ["https://help.twitch.tv/s/article/account-hacked?language=en_US"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "steps": [
+        "Open your Twitch settings, then Connections",
+        "Go to Other Connections",
+        "Disconnect the apps"
+      ],
+      "evidence": {
+        "source": "https://help.twitch.tv/s/article/account-hacked?language=en_US",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": ["Open the official help page", "Follow the steps to open a support ticket"],
+      "evidence": {
+        "source": "https://help.twitch.tv/s/article/account-hacked?language=en_US",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

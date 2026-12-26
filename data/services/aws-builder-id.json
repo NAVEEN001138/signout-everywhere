@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "aws-builder-id",
+  "name": "AWS Builder ID",
+  "covers": "The personal AWS Builder ID profile. This is not the root user or an IAM user of an AWS account",
+  "domains": ["aws.amazon.com"],
+  "categories": ["developer"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button deletes all active sessions.",
+    "url": "https://profile.aws.amazon.com/",
+    "web": [
+      "Sign in to your AWS Builder ID profile",
+      "Choose Security",
+      "Choose Delete all active sessions",
+      "Type the words the page asks for, then choose Delete all sessions"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "If you sign in with Google or Apple, that account stays signed in."
+      },
+      {
+        "kind": "other-devices",
+        "text": "Old code editor sessions can stay in the list for up to 90 days, even when they no longer work."
+      }
+    ],
+    "evidence": {
+      "source": "https://docs.aws.amazon.com/signin/latest/userguide/delete-sessions-builder-id.html",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "AWS tells you to change the password first and then sign out everywhere.",
+    "evidence": {
+      "source": "https://docs.aws.amazon.com/signin/latest/userguide/delete-sessions-builder-id.html",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {}
+}

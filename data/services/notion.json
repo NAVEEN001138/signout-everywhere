@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "notion",
+  "name": "Notion",
+  "covers": "Notion accounts",
+  "domains": ["notion.com"],
+  "categories": ["work", "storage"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button logs out every device except the one you are using.",
+    "web": ["Open Settings, then choose your name", "Choose Log out of all devices"],
+    "limits": [
+      {
+        "kind": "current-device",
+        "text": "The session you are using stays signed in."
+      }
+    ],
+    "evidence": {
+      "source": "https://www.notion.com/help/log-in-and-out",
+      "alsoSee": ["https://www.notion.com/help/create-delete-and-switch-workspaces"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official pages we read do not say what happens to other devices.",
+    "evidence": {
+      "source": "https://www.notion.com/help/log-in-and-out",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "twoStep": {
+      "steps": [
+        "Open Settings, then choose your name",
+        "Under Account security, add a method for 2-step verification"
+      ],
+      "evidence": {
+        "source": "https://www.notion.com/help/two-step-verification",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": [
+        "Open the official help page",
+        "Send Notion support a message from there. They can log you out remotely"
+      ],
+      "evidence": {
+        "source": "https://www.notion.com/help/create-delete-and-switch-workspaces",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "snapchat",
+  "name": "Snapchat",
+  "covers": "Snapchat accounts",
+  "domains": ["snapchat.com"],
+  "categories": ["social", "chat"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can log out devices and browsers one at a time.",
+    "url": "https://accounts.snapchat.com/",
+    "web": [
+      "Sign in at accounts.snapchat.com",
+      "Choose Session Management",
+      "Choose Log Out next to each device or browser you do not know, then confirm"
+    ],
+    "app": [
+      "Open Settings from your profile",
+      "Tap My Account, then Session Management",
+      "Tap the X next to a device or browser, then confirm"
+    ],
+    "limits": [
+      {
+        "kind": "delay",
+        "text": "A session may not end straight away."
+      },
+      {
+        "kind": "other",
+        "text": "The list does not show login details that are saved on a device."
+      }
+    ],
+    "evidence": {
+      "source": "https://help.snapchat.com/hc/en-us/articles/23515601788948-How-do-I-manage-the-devices-where-I-m-currently-signed-into-my-Snapchat-account",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://help.snapchat.com/hc/en-us/articles/7012348977684-I-forgot-my-password-How-do-I-reset-it",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://accounts.snapchat.com/accounts/change_password",
+      "evidence": {
+        "source": "https://help.snapchat.com/hc/en-us/articles/7012348977684-I-forgot-my-password-How-do-I-reset-it",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Open Settings from your profile",
+        "Tap My Account, then Two-Factor Authentication"
+      ],
+      "evidence": {
+        "source": "https://help.snapchat.com/hc/en-us/articles/7012304106644-How-do-I-set-up-Two-Factor-Authentication-2FA-on-Snapchat-with-SMS",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://accounts.snapchat.com/",
+      "steps": [
+        "Open accounts.snapchat.com",
+        "Enter the phone number or email of the account",
+        "Choose Forgot Password"
+      ],
+      "evidence": {
+        "source": "https://help.snapchat.com/hc/en-us/articles/7012348977684-I-forgot-my-password-How-do-I-reset-it",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

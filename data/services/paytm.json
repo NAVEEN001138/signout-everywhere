@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "paytm",
+  "name": "Paytm",
+  "covers": "Paytm accounts",
+  "domains": ["paytm.com"],
+  "categories": ["money"],
+  "regions": ["IN"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can log out devices one at a time in the app.",
+    "app": [
+      "Open Paytm and tap your profile icon at the top left",
+      "Tap Security & Privacy",
+      "Tap Manage Accounts on All Devices",
+      "Tap Logout next to each device you do not know, then confirm"
+    ],
+    "evidence": {
+      "source": "https://paytm.com/support/using-the-paytm-app/how-to-log-out-of-all-devices-linked-to-your-paytm-app",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official page we read does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://paytm.com/support/using-the-paytm-app/how-to-log-out-of-all-devices-linked-to-your-paytm-app",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {}
+}

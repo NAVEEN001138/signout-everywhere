@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "proton",
+  "name": "Proton",
+  "covers": "Proton Mail, VPN, Drive, Pass and Calendar",
+  "domains": ["proton.me"],
+  "categories": ["email", "identity", "storage"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button ends every session except the one you are using.",
+    "url": "https://account.proton.me/login",
+    "web": [
+      "Sign in at account.proton.me",
+      "Open Settings, then All settings",
+      "Open Security and privacy, then Session management",
+      "Choose Revoke all other sessions"
+    ],
+    "limits": [
+      {
+        "kind": "current-device",
+        "text": "The session you are using stays signed in."
+      }
+    ],
+    "evidence": {
+      "source": "https://proton.me/support/log-out-all-other-sessions",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "Proton tells you to do both: end the other sessions and change the password.",
+    "evidence": {
+      "source": "https://proton.me/support/login-security-alert",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "twoStep": {
+      "url": "https://account.proton.me/account-password",
+      "steps": [
+        "Sign in at account.proton.me",
+        "Open All settings, then Account and password",
+        "Go to Two-factor authentication"
+      ],
+      "evidence": {
+        "source": "https://proton.me/support/two-factor-authentication-2fa",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://account.proton.me/reset-password",
+      "note": "If you reset the password without a way to recover your data, you can lose access to older emails and files.",
+      "evidence": {
+        "source": "https://proton.me/support/reset-password",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

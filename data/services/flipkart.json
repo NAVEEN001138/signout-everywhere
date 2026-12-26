@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "flipkart",
+  "name": "Flipkart",
+  "covers": "Flipkart shopping accounts",
+  "domains": ["flipkart.com"],
+  "categories": ["shopping"],
+  "regions": ["IN"],
+  "signOutEverywhere": {
+    "support": "unknown",
+    "summary": "Flipkart tells takeover victims to log out and log in again, but gives no menu steps.",
+    "reason": "The official article we read gives general advice only.",
+    "evidence": {
+      "source": "https://stories.flipkart.com/7-ways-to-prevent-account-takeover-secure-access-to-your-flipkart-account",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official article tells you to change the password, but not what that does to other devices.",
+    "evidence": {
+      "source": "https://stories.flipkart.com/7-ways-to-prevent-account-takeover-secure-access-to-your-flipkart-account",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "recovery": {
+      "steps": [
+        "Open the Flipkart app or website",
+        "Open the Help Center and report the account takeover"
+      ],
+      "note": "Flipkart staff never ask for your password or OTP on a call.",
+      "evidence": {
+        "source": "https://stories.flipkart.com/7-ways-to-prevent-account-takeover-secure-access-to-your-flipkart-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

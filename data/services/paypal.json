@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "paypal",
+  "name": "PayPal",
+  "covers": "PayPal accounts",
+  "domains": ["paypal.com"],
+  "categories": ["money"],
+  "signOutEverywhere": {
+    "support": "unknown",
+    "summary": "PayPal explains how to remove a remembered device, but not whether that ends an open login.",
+    "reason": "The page we read describes remembered devices only. It does not mention signing out other sessions.",
+    "url": "https://www.paypal.com/myaccount/security/",
+    "web": [
+      "Open Settings on the PayPal website, then the Security tab",
+      "Next to Manage your logins, choose Manage",
+      "Remove each device you do not know"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "The PayPal app does not have this option. Use the website."
+      }
+    ],
+    "evidence": {
+      "source": "https://www.paypal.com/us/cshelp/article/what-is-multi-factor-authentication-and-a-remembered-device-help1156",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official page we read does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://www.paypal.com/us/cshelp/article/what-is-multi-factor-authentication-and-a-remembered-device-help1156",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {}
+}

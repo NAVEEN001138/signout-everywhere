@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/guidance.schema.json",
+  "links": [
+    {
+      "id": "refuge-devices",
+      "name": "Refuge: secure your tech",
+      "url": "https://refugetechsafety.org/secure-your-tech/",
+      "host": "refugetechsafety.org",
+      "phone": "0808 2000 247",
+      "region": "GB",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "hotline",
+      "name": "National Domestic Violence Hotline: internet safety",
+      "url": "https://www.thehotline.org/plan-for-safety/internet-safety/",
+      "host": "www.thehotline.org",
+      "phone": "800.799.7233",
+      "region": "US",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "nnedv",
+      "name": "NNEDV Safety Net: technology safety for survivors",
+      "url": "https://www.techsafety.org/resources-survivors",
+      "host": "www.techsafety.org",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "india-cybercrime",
+      "name": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in/",
+      "host": "cybercrime.gov.in",
+      "phone": "1930",
+      "region": "IN",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ncsc",
+      "name": "UK National Cyber Security Centre: recovering a hacked account",
+      "url": "https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account",
+      "host": "www.ncsc.gov.uk",
+      "region": "GB",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ftc",
+      "name": "US Federal Trade Commission: hacked email or social media account",
+      "url": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+      "host": "consumer.ftc.gov",
+      "region": "US",
+      "checked": "2026-12-27"
+    }
+  ]
+}

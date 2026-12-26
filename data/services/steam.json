@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "steam",
+  "name": "Steam",
+  "covers": "Steam accounts",
+  "domains": ["steampowered.com"],
+  "categories": ["gaming"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "The Authorized Devices page has an option to sign out everywhere.",
+    "url": "https://store.steampowered.com/account/authorizeddevices",
+    "web": [
+      "Open Authorized Devices in your Steam account",
+      "Look for devices you do not know",
+      "Choose Sign out everywhere"
+    ],
+    "evidence": {
+      "source": "https://help.steampowered.com/en/faqs/view/6639-EB3C-EC79-FF60",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://help.steampowered.com/en/faqs/view/5107-700D-89B4-A4CD",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "steps": [
+        "Open Steam on your computer, then Settings (Preferences on a Mac)",
+        "Open the Security tab",
+        "Choose Change Password"
+      ],
+      "evidence": {
+        "source": "https://help.steampowered.com/en/faqs/view/5107-700D-89B4-A4CD",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Open Steam on your computer, then Settings",
+        "Open Security, then Manage Steam Guard"
+      ],
+      "note": "Steam calls this Steam Guard.",
+      "evidence": {
+        "source": "https://help.steampowered.com/en/faqs/view/06B0-26E6-2CF8-254C",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://help.steampowered.com/",
+      "note": "When Steam asks for an email address, enter yours, even if someone changed the address on the account.",
+      "evidence": {
+        "source": "https://help.steampowered.com/en/faqs/view/0A94-F308-34A5-1988",
+        "alsoSee": ["https://help.steampowered.com/en/faqs/view/06B0-26E6-2CF8-254C"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

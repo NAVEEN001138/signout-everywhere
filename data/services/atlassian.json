@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "atlassian",
+  "name": "Atlassian",
+  "covers": "Jira, Confluence, Trello and other Atlassian cloud apps that use an Atlassian account",
+  "domains": ["atlassian.com"],
+  "categories": ["developer", "work"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button logs out every device except the one you are using.",
+    "url": "https://id.atlassian.com/manage-profile/security",
+    "web": [
+      "Open your Atlassian account security settings",
+      "Choose View and manage recent devices",
+      "Choose Log out of all devices at the bottom"
+    ],
+    "limits": [
+      {
+        "kind": "current-device",
+        "text": "The device you are using stays signed in."
+      }
+    ],
+    "evidence": {
+      "source": "https://support.atlassian.com/atlassian-account/docs/manage-recently-used-devices-for-your-atlassian-account/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official pages we read do not say what happens to other devices.",
+    "evidence": {
+      "source": "https://support.atlassian.com/atlassian-account/docs/manage-recently-used-devices-for-your-atlassian-account/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "twoStep": {
+      "url": "https://id.atlassian.com/manage-profile/security",
+      "steps": [
+        "Open your Atlassian account security settings",
+        "Choose Manage two-step verification",
+        "Enter your password, then choose Set up"
+      ],
+      "note": "Turning this on may log you out on other devices.",
+      "evidence": {
+        "source": "https://support.atlassian.com/atlassian-account/docs/manage-two-step-verification-for-your-atlassian-account/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": [
+        "If the account was locked, look for the unlock email from Atlassian",
+        "Do not unlock it if the failed logins were not yours",
+        "Contact Atlassian Support from the official page if you need help"
+      ],
+      "evidence": {
+        "source": "https://support.atlassian.com/atlassian-cloud/kb/im-locked-out-of-my-atlassian-account/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

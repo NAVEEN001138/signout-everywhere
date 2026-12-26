@@ -1,0 +1,103 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "github",
+  "name": "GitHub",
+  "covers": "GitHub.com accounts",
+  "domains": ["github.com"],
+  "categories": ["developer"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can revoke web and mobile sessions one at a time.",
+    "web": [
+      "Click your profile picture, then Settings",
+      "In the Access section, choose Sessions",
+      "For a web session, choose See more, then Revoke session",
+      "For a mobile session, choose Revoke next to the device"
+    ],
+    "limits": [
+      {
+        "kind": "api-tokens",
+        "text": "Also check SSH keys, access tokens and authorized apps. GitHub lists them as separate steps.",
+        "evidence": {
+          "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/preventing-unauthorized-access",
+          "alsoSee": [
+            "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/updating-your-github-access-credentials"
+          ],
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      },
+      {
+        "kind": "other",
+        "text": "Revoking a mobile session also stops that phone from being a two-factor option."
+      }
+    ],
+    "evidence": {
+      "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/viewing-and-managing-your-sessions",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "GitHub says that to sign out the mobile app after a password reset, you can revoke the GitHub iOS or GitHub Android app.",
+    "evidence": {
+      "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/updating-your-github-access-credentials",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://github.com/password_reset",
+      "evidence": {
+        "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/updating-your-github-access-credentials",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Click your profile picture, then Settings",
+        "In the Access section, choose Password and authentication",
+        "Choose Enable two-factor authentication"
+      ],
+      "evidence": {
+        "source": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "steps": [
+        "Click your profile picture, then Settings",
+        "In the Integrations section, choose Applications",
+        "Check both Authorized OAuth Apps and Authorized GitHub Apps",
+        "Choose Revoke, or Revoke all"
+      ],
+      "evidence": {
+        "source": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/reviewing-your-authorized-oauth-apps",
+        "alsoSee": [
+          "https://docs.github.com/en/apps/using-github-apps/reviewing-and-revoking-authorization-of-github-apps"
+        ],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": [
+        "Secure the email account linked to GitHub first",
+        "Contact GitHub Support from the official help page if someone changed your sign-in details"
+      ],
+      "note": "If you lose every two-factor method and every recovery code, GitHub cannot restore the account.",
+      "evidence": {
+        "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/preventing-unauthorized-access",
+        "alsoSee": [
+          "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials"
+        ],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

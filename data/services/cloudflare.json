@@ -1,0 +1,79 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "covers": "Cloudflare dashboard logins",
+  "domains": ["cloudflare.com"],
+  "categories": ["developer"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can revoke other sessions one at a time.",
+    "web": [
+      "Sign in to the Cloudflare dashboard",
+      "Open My Profile, then Sessions",
+      "Choose Revoke on a session, then enter your password"
+    ],
+    "limits": [
+      {
+        "kind": "current-device",
+        "text": "You cannot revoke the session you are using."
+      },
+      {
+        "kind": "api-tokens",
+        "text": "API keys and tokens are a separate step. Change them too.",
+        "evidence": {
+          "source": "https://developers.cloudflare.com/fundamentals/account/account-security/secure-a-compromised-account/",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
+    "evidence": {
+      "source": "https://developers.cloudflare.com/fundamentals/account/account-security/manage-active-sessions/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "Cloudflare lists the password change and revoking sessions as two separate steps. Do both.",
+    "evidence": {
+      "source": "https://developers.cloudflare.com/fundamentals/account/account-security/secure-a-compromised-account/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "steps": [
+        "Open your Profile in the dashboard, then Authentication",
+        "Next to Password, choose Change Password"
+      ],
+      "evidence": {
+        "source": "https://developers.cloudflare.com/fundamentals/user-profiles/change-password-or-email/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Open My Profile in the dashboard, then Authentication",
+        "Add an app or security key, or enable email codes"
+      ],
+      "evidence": {
+        "source": "https://developers.cloudflare.com/fundamentals/user-profiles/2fa/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://dash.cloudflare.com/account-recovery",
+      "note": "If you cannot open the email address you sign in with, use dash.cloudflare.com/login-help instead.",
+      "evidence": {
+        "source": "https://developers.cloudflare.com/fundamentals/user-profiles/account-recovery/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

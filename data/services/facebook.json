@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "facebook",
+  "name": "Facebook",
+  "covers": "Facebook accounts",
+  "domains": ["facebook.com"],
+  "categories": ["social"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "You can select all sessions and log them out together.",
+    "web": [
+      "Click your profile picture, then Settings and privacy, then Settings",
+      "Open Accounts Centre, then Password and security",
+      "Open Where you're logged in and choose your account",
+      "Choose Select devices to log out, then Select all",
+      "Choose Log out, then Log out again to confirm"
+    ],
+    "evidence": {
+      "source": "https://www.facebook.com/help/211990645501187",
+      "alsoSee": ["https://www.facebook.com/help/213395615347144"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://www.facebook.com/help/213395615347144",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "steps": [
+        "Click your profile picture, then Settings and privacy, then Settings",
+        "Open Accounts Centre, then Password and security",
+        "Choose Change password, then pick the account"
+      ],
+      "evidence": {
+        "source": "https://www.facebook.com/help/213395615347144",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Click your profile picture, then Settings and privacy, then Settings",
+        "Open Accounts Centre, then Password and security",
+        "Choose Two-factor authentication, then pick the account"
+      ],
+      "evidence": {
+        "source": "https://www.facebook.com/help/148233965247823",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://www.facebook.com/hacked",
+      "note": "If you can, use a device you have used for Facebook before.",
+      "evidence": {
+        "source": "https://www.facebook.com/help/203305893040179",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

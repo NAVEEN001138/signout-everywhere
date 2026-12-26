@@ -1,0 +1,81 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "google",
+  "name": "Google",
+  "covers": "Gmail, YouTube, Drive, Android and everything else that uses a Google Account",
+  "domains": ["google.com"],
+  "categories": ["email", "identity"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can sign out devices one at a time. The help page does not describe a single button for all of them.",
+    "url": "https://myaccount.google.com/device-activity",
+    "web": [
+      "Open myaccount.google.com",
+      "Choose Security & sign-in",
+      "Under Your devices, choose Manage all devices",
+      "Pick a device, then choose Sign out",
+      "Repeat for every session with the same device name, and for each device you do not know"
+    ],
+    "evidence": {
+      "source": "https://support.google.com/accounts/answer/3067630",
+      "alsoSee": ["https://support.google.com/accounts/answer/6294825"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "yes",
+    "note": "Some things stay signed in: devices you use to prove it is you, some devices with third-party apps you allowed, and home devices you gave access to.",
+    "evidence": {
+      "source": "https://support.google.com/accounts/answer/41078",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://myaccount.google.com/signinoptions/password",
+      "steps": [
+        "Open myaccount.google.com",
+        "Choose Security & sign-in",
+        "Under How you sign in to Google, choose Password"
+      ],
+      "evidence": {
+        "source": "https://support.google.com/accounts/answer/41078",
+        "alsoSee": ["https://support.google.com/accounts/answer/6294825"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "url": "https://myaccount.google.com/signinoptions/two-step-verification",
+      "evidence": {
+        "source": "https://support.google.com/accounts/answer/6294825",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "url": "https://myaccount.google.com/linkedapps",
+      "steps": [
+        "Open the linked apps page",
+        "Choose Access to your Google Account, then pick an app",
+        "Choose See details, then Remove access"
+      ],
+      "evidence": {
+        "source": "https://support.google.com/accounts/answer/13533235",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://accounts.google.com/signin/recovery",
+      "note": "Google says it does not work with any service that claims to give account or password support.",
+      "evidence": {
+        "source": "https://support.google.com/accounts/answer/7682439",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "amazon",
+  "name": "Amazon",
+  "covers": "Amazon shopping accounts and devices",
+  "domains": ["amazon.com", "amazon.in"],
+  "categories": ["shopping", "streaming"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can deregister devices one at a time. A password change signs out most of the rest.",
+    "url": "https://www.amazon.com/mydevices",
+    "web": [
+      "Open Manage Your Devices",
+      "Choose the Devices tab, then a device you do not know",
+      "Choose Deregister"
+    ],
+    "evidence": {
+      "source": "https://www.amazon.in/gp/help/customer/display.html?nodeId=G5LD93RTW3MMDKCR",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "yes",
+    "note": "This covers Amazon apps and websites on devices that are not Kindles.",
+    "evidence": {
+      "source": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GURTW7LKKSGYQ26J",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://www.amazon.com/gp/css/account/info/view.html",
+      "steps": ["Open Your Account, then Login and Security", "Choose Edit next to your password"],
+      "evidence": {
+        "source": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G3JHAKLM2QKM6NXS",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://www.amazon.com/gp/css/account/forgot-password/email.html",
+      "evidence": {
+        "source": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GH3NM2YWEFEL2CQ4",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

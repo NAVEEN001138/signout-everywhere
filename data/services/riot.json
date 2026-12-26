@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "riot",
+  "name": "Riot Games",
+  "covers": "League of Legends, VALORANT and other Riot games",
+  "domains": ["riotgames.com"],
+  "categories": ["gaming"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button logs out all devices and removes their trusted status.",
+    "url": "https://account.riotgames.com/",
+    "web": [
+      "Sign in to your Riot account page",
+      "Find the Login Management card",
+      "Choose Log Out Everywhere"
+    ],
+    "evidence": {
+      "source": "https://support.riotgames.com/en-us/riot/account/multi-factor-authentication-how-to-faq",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official pages we read do not say what happens to other devices.",
+    "evidence": {
+      "source": "https://support.riotgames.com/en-us/riot/account/unusual-login-activity",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://recovery.riotgames.com/en/forgot-password",
+      "evidence": {
+        "source": "https://support.riotgames.com/en-us/riot/account/unusual-login-activity",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "url": "https://account.riotgames.com/#mfa-card",
+      "steps": [
+        "Sign in to your Riot account page",
+        "Find the Multi-Factor Authentication card",
+        "Choose Enable, then follow the email"
+      ],
+      "evidence": {
+        "source": "https://support.riotgames.com/en-us/riot/account/multi-factor-authentication-how-to-faq",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://recovery.riotgames.com/en",
+      "evidence": {
+        "source": "https://support.riotgames.com/en-us/riot/account/unusual-login-activity",
+        "alsoSee": ["https://support.riotgames.com/en-us/riot/account/recover-your-account"],
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

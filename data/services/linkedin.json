@@ -1,0 +1,91 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "linkedin",
+  "name": "LinkedIn",
+  "covers": "LinkedIn accounts",
+  "domains": ["linkedin.com"],
+  "categories": ["social"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One option ends every session except the one you are using.",
+    "url": "https://www.linkedin.com/psettings/sessions",
+    "web": [
+      "Click the Me icon, then Settings & Privacy",
+      "Open Sign in & security, then Where you're signed in",
+      "Choose Sign out of all these sessions",
+      "Enter your password, then choose End session"
+    ],
+    "app": [
+      "Tap your profile picture, then Settings",
+      "Under Sign in & security, tap Where you're signed in",
+      "Tap End these sessions",
+      "Enter your password, then tap Done"
+    ],
+    "limits": [
+      {
+        "kind": "current-device",
+        "text": "The session you are using stays signed in."
+      }
+    ],
+    "evidence": {
+      "source": "https://www.linkedin.com/help/linkedin/answer/a1342354",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "optional",
+    "note": "Turn on Require all devices to sign in with new password before you save.",
+    "evidence": {
+      "source": "https://www.linkedin.com/help/linkedin/answer/a1379143/changing-your-password",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://www.linkedin.com/psettings/account-preferences",
+      "steps": [
+        "Click the Me icon, then Settings & Privacy",
+        "Under Sign in & security, choose Change password"
+      ],
+      "evidence": {
+        "source": "https://www.linkedin.com/help/linkedin/answer/a1379143/changing-your-password",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Click the Me icon, then Settings & Privacy",
+        "Open Sign in & security, then Two-factor authentication",
+        "Choose Turn on"
+      ],
+      "evidence": {
+        "source": "https://www.linkedin.com/help/linkedin/answer/a1381088",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "steps": [
+        "Open Settings & Privacy, then Account preferences",
+        "Go to Partners & services",
+        "Choose Change next to a third party to see what is connected"
+      ],
+      "evidence": {
+        "source": "https://www.linkedin.com/help/linkedin/answer/a1342354",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://www.linkedin.com/uas/request-password-reset",
+      "evidence": {
+        "source": "https://www.linkedin.com/help/linkedin/answer/a1340402",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

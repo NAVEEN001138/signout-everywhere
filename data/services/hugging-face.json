@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "hugging-face",
+  "name": "Hugging Face",
+  "covers": "Hugging Face Hub accounts",
+  "domains": ["huggingface.co", "hf.co"],
+  "categories": ["developer", "ai"],
+  "signOutEverywhere": {
+    "support": "unknown",
+    "summary": "We found no official page that explains how to end other sessions.",
+    "reason": "The security pages we read cover tokens and two-factor authentication, but not signing out other devices.",
+    "limits": [
+      {
+        "kind": "api-tokens",
+        "text": "If a token leaked, delete or refresh it on the Access Tokens page.",
+        "evidence": {
+          "source": "https://huggingface.co/docs/hub/security-tokens",
+          "checked": "2026-12-27",
+          "method": "official-docs"
+        }
+      }
+    ],
+    "evidence": {
+      "source": "https://huggingface.co/docs/hub/security",
+      "alsoSee": ["https://huggingface.co/docs/hub/security-2fa"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official pages we read do not say what happens to other sessions.",
+    "evidence": {
+      "source": "https://huggingface.co/docs/hub/security",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "twoStep": {
+      "url": "https://hf.co/settings/authentication",
+      "evidence": {
+        "source": "https://huggingface.co/docs/hub/security-2fa",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "accessTokens": {
+      "url": "https://huggingface.co/settings/tokens",
+      "steps": ["Open the Access Tokens page", "Delete or refresh each token you do not trust"],
+      "evidence": {
+        "source": "https://huggingface.co/docs/hub/security-tokens",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

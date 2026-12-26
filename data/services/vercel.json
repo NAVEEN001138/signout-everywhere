@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "vercel",
+  "name": "Vercel",
+  "covers": "Vercel accounts",
+  "domains": ["vercel.com"],
+  "categories": ["developer"],
+  "signOutEverywhere": {
+    "support": "unknown",
+    "summary": "We found no official page that explains how to end other sessions.",
+    "reason": "The account and two-factor pages we read do not describe signing out other devices.",
+    "evidence": {
+      "source": "https://vercel.com/docs/accounts",
+      "alsoSee": ["https://vercel.com/docs/two-factor-authentication"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official pages we read do not mention an account password. They describe signing in by email, Git provider or passkey.",
+    "evidence": {
+      "source": "https://vercel.com/docs/accounts",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "twoStep": {
+      "url": "https://vercel.com/account/settings/authentication",
+      "evidence": {
+        "source": "https://vercel.com/docs/two-factor-authentication",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://vercel.com/accountrecovery",
+      "evidence": {
+        "source": "https://vercel.com/docs/accounts",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "claude",
+  "name": "Claude",
+  "covers": "Claude accounts from Anthropic, including Claude Code",
+  "domains": ["claude.ai", "claude.com"],
+  "categories": ["ai", "developer"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button logs out all browsers, phones, desktop apps and Claude Code.",
+    "url": "https://claude.ai/settings/account",
+    "web": [
+      "Open claude.ai in a web browser and sign in",
+      "Click your initials at the bottom left, then Settings",
+      "Open Account",
+      "Choose Log out of all devices and confirm"
+    ],
+    "limits": [
+      {
+        "kind": "api-tokens",
+        "text": "API keys keep working."
+      },
+      {
+        "kind": "other",
+        "text": "You need a web browser. The iPhone and Android apps do not have this option."
+      }
+    ],
+    "evidence": {
+      "source": "https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "no-password",
+    "note": "You sign in with Google or a link sent to your email. Secure that email account first.",
+    "evidence": {
+      "source": "https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "connectedApps": {
+      "url": "https://claude.ai/settings/account",
+      "steps": [
+        "Open Settings, then Account",
+        "Look for External apps you signed in to with Claude",
+        "Unlink the apps you do not know"
+      ],
+      "evidence": {
+        "source": "https://support.claude.com/en/articles/13124001-manage-your-active-sessions",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": [
+        "Open any page of the Claude Help Center",
+        "Choose the message icon at the bottom right to contact support"
+      ],
+      "evidence": {
+        "source": "https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

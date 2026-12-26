@@ -1,0 +1,65 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "adobe",
+  "name": "Adobe",
+  "covers": "Creative Cloud, Acrobat and other Adobe services",
+  "domains": ["adobe.com"],
+  "categories": ["work", "storage"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "The option to sign out active logins appears while you change your password.",
+    "url": "https://account.adobe.com/security",
+    "web": [
+      "Open Sign-in and security in your Adobe account",
+      "In the Password section, choose Change",
+      "Enter the old and new passwords",
+      "Tick the box to sign out of your active logins, then choose Update Password"
+    ],
+    "evidence": {
+      "source": "https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/reset-adobe-password.html",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "optional",
+    "note": "Tick the box to sign out of your active logins.",
+    "evidence": {
+      "source": "https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/reset-adobe-password.html",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://account.adobe.com/security",
+      "evidence": {
+        "source": "https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/reset-adobe-password.html",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "connectedApps": {
+      "url": "https://account.adobe.com/privacy",
+      "steps": [
+        "Open Data and privacy in your Adobe account",
+        "Go to Connected apps",
+        "Choose Revoke access, or Revoke all access"
+      ],
+      "evidence": {
+        "source": "https://helpx.adobe.com/account/individual/manage-your-account/revoke-third-party-app-access-adobe-account.html",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://account.adobe.com/",
+      "steps": ["Open account.adobe.com", "Choose Get help signing in, then Reset your password"],
+      "evidence": {
+        "source": "https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/reset-adobe-password.html",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

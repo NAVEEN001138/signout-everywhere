@@ -1,0 +1,81 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "microsoft",
+  "name": "Microsoft account",
+  "covers": "Outlook mail, OneDrive, Windows, Xbox sign-in and other personal Microsoft services",
+  "domains": ["microsoft.com", "live.com"],
+  "categories": ["email", "identity"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One button signs the account out of browsers, apps and other places, but not Xbox consoles.",
+    "url": "https://account.microsoft.com/security",
+    "web": [
+      "Sign in to the security page of your Microsoft account",
+      "Open Additional security options",
+      "Scroll to Sign out everywhere and choose Sign out"
+    ],
+    "limits": [
+      {
+        "kind": "delay",
+        "text": "It can take up to 24 hours to finish."
+      },
+      {
+        "kind": "other-devices",
+        "text": "Xbox consoles stay signed in. Sign out on the console itself."
+      }
+    ],
+    "evidence": {
+      "source": "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-sign-out-of-your-microsoft-account-everywhere",
+      "alsoSee": [
+        "https://support.microsoft.com/en-us/accounts-billing/security/how-to-use-two-step-verification-with-your-microsoft-account"
+      ],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://support.microsoft.com/en-us/accounts-billing/manage/change-your-microsoft-account-password",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://account.live.com/password/Change",
+      "steps": ["Sign in at account.microsoft.com", "Open Security, then choose Change Password"],
+      "evidence": {
+        "source": "https://support.microsoft.com/en-us/accounts-billing/manage/change-your-microsoft-account-password",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "url": "https://account.microsoft.com/security",
+      "steps": [
+        "Open the Security tab of your account",
+        "Choose Manage how I sign in",
+        "Under Two-step verification, choose Turn on"
+      ],
+      "evidence": {
+        "source": "https://support.microsoft.com/en-us/accounts-billing/security/how-to-use-two-step-verification-with-your-microsoft-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": [
+        "Open the official help page",
+        "Choose Start to run the sign-in helper",
+        "Scan your PC for malware before you change the password"
+      ],
+      "evidence": {
+        "source": "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

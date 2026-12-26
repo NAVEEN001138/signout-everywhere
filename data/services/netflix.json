@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "netflix",
+  "name": "Netflix",
+  "covers": "Netflix accounts",
+  "domains": ["netflix.com"],
+  "categories": ["streaming"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One page signs out all devices.",
+    "url": "https://www.netflix.com/ManageDevices",
+    "web": [
+      "Sign in at netflix.com",
+      "Open netflix.com/ManageDevices to sign out of all devices",
+      "To end only some devices, use the Manage Access & Devices page instead"
+    ],
+    "evidence": {
+      "source": "https://help.netflix.com/en/node/13243",
+      "alsoSee": ["https://help.netflix.com/en/node/18"],
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "optional",
+    "note": "Keep Sign out all devices ticked when you save the new password.",
+    "evidence": {
+      "source": "https://help.netflix.com/en/node/365",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "url": "https://www.netflix.com/password",
+      "evidence": {
+        "source": "https://help.netflix.com/en/node/365",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://www.netflix.com/loginhelp",
+      "evidence": {
+        "source": "https://help.netflix.com/en/node/365",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

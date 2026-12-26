@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "instagram",
+  "name": "Instagram",
+  "covers": "Instagram accounts",
+  "domains": ["instagram.com"],
+  "categories": ["social"],
+  "signOutEverywhere": {
+    "support": "partial",
+    "summary": "You can select several devices and log them out together. The help page does not mention a button for all of them.",
+    "web": [
+      "Click More at the bottom left, then Settings",
+      "Open Password and security, then Where you're logged in",
+      "Choose your account, then Select devices to log out",
+      "Select every device you want to end, then choose Log out"
+    ],
+    "limits": [
+      {
+        "kind": "other",
+        "text": "Some accounts do not have this menu yet. The help page describes an older one named Login Activity."
+      }
+    ],
+    "evidence": {
+      "source": "https://help.instagram.com/2761108904184084",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official password page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://help.instagram.com/129844100551729",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "steps": [
+        "Open your profile, then tap Menu",
+        "Tap Password and security, then Change password",
+        "Pick the account and enter the new password"
+      ],
+      "evidence": {
+        "source": "https://help.instagram.com/129844100551729",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Click More at the bottom left, then Settings",
+        "In Accounts Center, choose See more, then Password and security",
+        "Choose Two-factor authentication, then pick the account"
+      ],
+      "evidence": {
+        "source": "https://help.instagram.com/566810106808145",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "url": "https://www.instagram.com/hacked",
+      "evidence": {
+        "source": "https://help.instagram.com/149494825257596",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

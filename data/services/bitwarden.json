@@ -1,0 +1,65 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "bitwarden",
+  "name": "Bitwarden",
+  "covers": "Bitwarden password manager accounts",
+  "domains": ["bitwarden.com"],
+  "categories": ["password-manager"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "Deauthorize sessions forces a log out on all devices.",
+    "web": [
+      "Sign in to the Bitwarden web app",
+      "Open your account settings",
+      "Choose Deauthorize sessions"
+    ],
+    "evidence": {
+      "source": "https://bitwarden.com/help/security-faqs/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "yes",
+    "note": "Other apps can stay signed in for up to an hour.",
+    "evidence": {
+      "source": "https://bitwarden.com/help/master-password/",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "steps": [
+        "Sign in to the Bitwarden web app",
+        "Open Settings, then Security, then Master password",
+        "Enter the old and new passwords, then choose Change master password"
+      ],
+      "evidence": {
+        "source": "https://bitwarden.com/help/master-password/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Sign in to the Bitwarden web app",
+        "Open Settings, then Security, then Two-step login"
+      ],
+      "evidence": {
+        "source": "https://bitwarden.com/help/setup-two-step-login/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "recovery": {
+      "steps": ["Open the official help page", "Try each option it lists"],
+      "note": "If none of the options work, Bitwarden cannot recover the account or its data.",
+      "evidence": {
+        "source": "https://bitwarden.com/help/forgot-master-password/",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}

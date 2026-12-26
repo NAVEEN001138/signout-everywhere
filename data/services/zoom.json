@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schema/service.schema.json",
+  "id": "zoom",
+  "name": "Zoom",
+  "covers": "Zoom accounts",
+  "domains": ["zoom.com"],
+  "categories": ["work"],
+  "signOutEverywhere": {
+    "support": "yes",
+    "summary": "One option signs out all sessions.",
+    "web": [
+      "Sign in to the Zoom web portal and open your profile",
+      "Go to Where you're logged in",
+      "Choose Sign me out of all sessions, then Sign out"
+    ],
+    "evidence": {
+      "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060639",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "passwordChange": {
+    "signsOutOthers": "unknown",
+    "note": "The official page does not say what happens to other devices.",
+    "evidence": {
+      "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060639",
+      "checked": "2026-12-27",
+      "method": "official-docs"
+    }
+  },
+  "pages": {
+    "password": {
+      "steps": [
+        "Sign in to the Zoom web portal and open your profile",
+        "In the Sign In section, choose Edit next to Sign-In Password"
+      ],
+      "evidence": {
+        "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060639",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    },
+    "twoStep": {
+      "steps": [
+        "Sign in to the Zoom web portal and open your profile",
+        "In the Sign In section, turn on Two-Factor Authentication"
+      ],
+      "evidence": {
+        "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060639",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
+}
