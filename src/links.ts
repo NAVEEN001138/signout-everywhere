@@ -1,4 +1,4 @@
-import { listLinks, type GuidanceLink, type Service } from './model.ts';
+import { type GuidanceLink, listLinks, type Service } from './model.ts';
 import { hostBelongsTo } from './rules.ts';
 
 /**

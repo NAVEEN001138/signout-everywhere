@@ -182,7 +182,7 @@
           "description": "Only needed when the source differs from the one for the sign-out steps."
         }
       },
-      "description": "Something the official source says the sign-out does not do."
+      "description": "Something the sign-out does not do, or something else the official source says to do as well. Most important first."
     },
     "signOut": {
       "type": "object",
@@ -242,7 +242,7 @@
         "limits": {
           "type": "array",
           "minItems": 1,
-          "maxItems": 6,
+          "maxItems": 4,
           "items": {
             "$ref": "#/$defs/limit"
           }

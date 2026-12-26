@@ -97,6 +97,14 @@ export function checkText(text: string, domains: readonly string[]): string[] {
   return problems;
 }
 
+/** Someone in a hurry cannot follow "open the official help page" when nothing says which page. */
+function checkPageLinks(service: Service): string[] {
+  return PAGE_KINDS.filter((kind) => {
+    const page = service.pages[kind];
+    return !page?.url && page?.steps?.some((step) => /\bofficial (?:\w+ )?page\b/i.test(step));
+  }).map((kind) => `pages.${kind}: a step names an official page, so add its address as url`);
+}
+
 function listTexts(service: Service): { path: string; text: string }[] {
   const { signOutEverywhere: out, passwordChange } = service;
   const texts = [
@@ -149,7 +157,7 @@ export function checkService(
   service: Service,
   context: { fileName: string; approvedDomains: readonly string[]; today: string },
 ): string[] {
-  const problems = checkDomains(service, context.approvedDomains);
+  const problems = [...checkDomains(service, context.approvedDomains), ...checkPageLinks(service)];
   if (context.fileName !== `${service.id}.json`) {
     problems.push(`id: ${service.id} must match the file name ${context.fileName}`);
   }

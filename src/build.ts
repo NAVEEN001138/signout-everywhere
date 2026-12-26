@@ -6,8 +6,8 @@ import { publish } from './dataset.ts';
 import type { Translation } from './i18n.ts';
 import { compareTranslations } from './i18n.ts';
 import { loadDataset } from './load.ts';
-import { checkLink } from './rules.ts';
 import { renderPage } from './render.ts';
+import { checkLink } from './rules.ts';
 
 export interface BuildOptions {
   root: string;

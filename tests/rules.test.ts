@@ -115,6 +115,16 @@ describe('checkService', () => {
     }
   });
 
+  it('needs an address when a step sends people to an official page', () => {
+    const steps = ['Open the official help page'];
+    const url = 'https://help.example.com/hacked';
+    assert.match(
+      problemsOf({ pages: { recovery: { steps, evidence: EVIDENCE } } }),
+      /add its address/,
+    );
+    assert.equal(problemsOf({ pages: { recovery: { url, steps, evidence: EVIDENCE } } }), '');
+  });
+
   it('looks inside limits, pages and extra sources', () => {
     const bad = { ...EVIDENCE, alsoSee: ['https://attacker.test/'] };
     const out = makeService().signOutEverywhere;

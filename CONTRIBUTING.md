@@ -35,9 +35,10 @@ No Node.js? Edit the file on the GitHub website. The same check runs on your pul
 - **Use your own words.** Copy menu labels exactly, but no sentences.
 - **One action in each step**, in the order a person does them. Up to eight steps.
 - **Add a direct link only if an official page links to it or names it.** Do not guess addresses.
-  Remove tracking parts such as `utm_source`.
+  Remove tracking parts such as `utm_source`. When a step names an official page, add its `url`.
 - **Write down what the sign-out misses** in `limits`: the current device, connected apps, access
-  tokens, or a delay.
+  tokens, or a delay. Add other steps that the official page asks for. At most four, most important
+  first.
 - **`method`** is `official-docs` when you read the page. Use `signed-in` only when you also did the
   steps with your own account and saw the result. Never test with someone else's account.
 

@@ -85,7 +85,7 @@
         "Open the sign-in page and enter your details",
         "On the two-factor page, choose Use a recovery code or request a reset"
       ],
-      "note": "A recovery code puts a 72-hour security hold on the account. If you see a hold but used no code, contact npm Support at once.",
+      "note": "A recovery code puts a 72-hour security hold on the account. You can still change your password. If you see a hold but used no code, contact npm Support at once.",
       "evidence": {
         "source": "https://docs.npmjs.com/recovering-your-2fa-enabled-account/",
         "checked": "2026-12-27",
