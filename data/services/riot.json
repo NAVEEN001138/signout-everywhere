@@ -53,6 +53,7 @@
     },
     "recovery": {
       "url": "https://recovery.riotgames.com/en",
+      "note": "If the recovery tool does not work, submit a support ticket. Tell Riot at once about purchases that you did not make.",
       "evidence": {
         "source": "https://support.riotgames.com/en-us/riot/account/unusual-login-activity",
         "alsoSee": ["https://support.riotgames.com/en-us/riot/account/recover-your-account"],

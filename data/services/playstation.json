@@ -45,6 +45,7 @@
   },
   "pages": {
     "recovery": {
+      "url": "https://www.playstation.com/en-us/support/account/recover-account/",
       "steps": [
         "On the PlayStation sign-in page, choose Trouble Signing In?",
         "Choose Recover Your Account",

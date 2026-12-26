@@ -10,6 +10,7 @@
     "summary": "One button logs out phones, tablets, computers and the web player.",
     "url": "https://www.spotify.com/account/sign-out-everywhere/",
     "web": [
+      "Reset your password first",
       "Open your Spotify account page",
       "Under Security and privacy, choose Sign out everywhere",
       "On the next page, choose Sign out everywhere again"
@@ -31,7 +32,10 @@
     ],
     "evidence": {
       "source": "https://support.spotify.com/us/article/protect-your-account/",
-      "alsoSee": ["https://support.spotify.com/us/article/how-to-log-out/"],
+      "alsoSee": [
+        "https://support.spotify.com/us/article/how-to-log-out/",
+        "https://support.spotify.com/us/article/hacked-account-help/"
+      ],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -56,7 +60,11 @@
     },
     "connectedApps": {
       "url": "https://www.spotify.com/account/apps/",
-      "steps": ["Open Manage apps", "Choose Remove Access next to each app"],
+      "steps": [
+        "Open Manage apps",
+        "Choose Remove Access next to every app. You can connect them again later"
+      ],
+      "note": "Also change the password of an email, Facebook or Apple account that is linked to Spotify.",
       "evidence": {
         "source": "https://support.spotify.com/us/article/hacked-account-help/",
         "checked": "2026-12-27",
@@ -65,9 +73,10 @@
     },
     "recovery": {
       "url": "https://support.spotify.com/contact-spotify-anonymous/",
-      "note": "If you only forgot the password, use the password reset page instead.",
+      "note": "If you only forgot the password, use spotify.com/password-reset instead.",
       "evidence": {
         "source": "https://support.spotify.com/us/article/hacked-account-help/",
+        "alsoSee": ["https://support.spotify.com/us/article/reset-password/"],
         "checked": "2026-12-27",
         "method": "official-docs"
       }

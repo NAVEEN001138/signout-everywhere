@@ -9,7 +9,11 @@
     "support": "yes",
     "summary": "Sign Out Everywhere logs you out in every place, including third-party apps.",
     "url": "https://www.twitch.tv/settings/security",
-    "web": ["Open your Twitch security settings", "Choose Sign Out Everywhere"],
+    "web": [
+      "Open your Twitch security settings",
+      "Choose Sign Out Everywhere",
+      "Then change your password"
+    ],
     "evidence": {
       "source": "https://help.twitch.tv/s/article/account-hacked?language=en_US",
       "alsoSee": ["https://help.twitch.tv/s/article/twitch-account-settings?language=en_US"],
@@ -19,9 +23,10 @@
   },
   "passwordChange": {
     "signsOutOthers": "unknown",
-    "note": "The official pages we read do not say what happens to other devices.",
+    "note": "The change resets your stream key and cuts off linked third-party services. Twitch does not say whether other devices are signed out.",
     "evidence": {
-      "source": "https://help.twitch.tv/s/article/twitch-account-settings?language=en_US",
+      "source": "https://help.twitch.tv/s/article/how-to-change-password?language=en_US",
+      "alsoSee": ["https://help.twitch.tv/s/article/twitch-account-settings?language=en_US"],
       "checked": "2026-12-27",
       "method": "official-docs"
     }
@@ -43,7 +48,7 @@
         "Open Security and Privacy settings",
         "Choose Set Up Two-Factor Authentication, then Enable 2FA"
       ],
-      "note": "Turning this on logs you out on every other device.",
+      "note": "You need a verified email address and a phone number. Twitch creates an Authy account for that number. Turning this on logs you out on every other device.",
       "evidence": {
         "source": "https://help.twitch.tv/s/article/two-factor-authentication?language=en_US",
         "alsoSee": ["https://help.twitch.tv/s/article/account-hacked?language=en_US"],
@@ -64,7 +69,12 @@
       }
     },
     "recovery": {
-      "steps": ["Open the official help page", "Follow the steps to open a support ticket"],
+      "url": "https://help.twitch.tv/s/article/account-hacked?language=en_US",
+      "steps": [
+        "Ask for a password reset first",
+        "If no email arrives, or you still cannot get in, open a support ticket",
+        "Choose Account/Login Issues, then Logging In, then My account has been hacked or stolen"
+      ],
       "evidence": {
         "source": "https://help.twitch.tv/s/article/account-hacked?language=en_US",
         "checked": "2026-12-27",

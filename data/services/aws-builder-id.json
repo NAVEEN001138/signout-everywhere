@@ -10,8 +10,8 @@
     "summary": "One button deletes all active sessions.",
     "url": "https://profile.aws.amazon.com/",
     "web": [
-      "Sign in to your AWS Builder ID profile",
-      "Choose Security",
+      "Sign in to your AWS Builder ID profile and choose Security",
+      "Change your password first",
       "Choose Delete all active sessions",
       "Type the words the page asks for, then choose Delete all sessions"
     ],
@@ -40,5 +40,16 @@
       "method": "official-docs"
     }
   },
-  "pages": {}
+  "pages": {
+    "password": {
+      "url": "https://profile.aws.amazon.com/",
+      "steps": ["Sign in to your AWS Builder ID profile", "Choose Security, then Change password"],
+      "note": "If you sign in with Google, Apple, GitHub or Amazon, change the password there instead.",
+      "evidence": {
+        "source": "https://docs.aws.amazon.com/signin/latest/userguide/change-password-builder-id.html",
+        "checked": "2026-12-27",
+        "method": "official-docs"
+      }
+    }
+  }
 }
