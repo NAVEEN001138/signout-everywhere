@@ -1,35 +1,17 @@
-import { fill, isStale, matches, normalise, parseTicks, STALE_AFTER_DAYS } from './logic.js';
+import { find, readServices, setUpSearch, warnAboutOldChecks } from './list.js';
+import { fill, parseTicks } from './logic.js';
 
 /** Adds search, ticks and age warnings. Without this file the page is still fully readable. */
 
 const STORAGE_KEY = 'signout-everywhere:done';
 const CACHE_PREFIX = 'signout-everywhere-';
 
-/**
- * @template {Element} T
- * @param {string} selector
- * @param {new () => T} type
- * @param {ParentNode} [root]
- * @returns {T}
- */
-function find(selector, type, root = document) {
-  const element = root.querySelector(selector);
-  if (!(element instanceof type)) throw new Error(`The page has no ${selector}`);
-  return element;
-}
-
 const messages = find('#messages', HTMLElement).dataset;
 const status = find('#status', HTMLElement);
-const items = [...document.querySelectorAll('[data-service]')].map((element) => {
-  const id = element.getAttribute('data-service') ?? '';
-  return {
-    id,
-    element: /** @type {HTMLElement} */ (element),
-    box: find('input', HTMLInputElement, element),
-    details: find('details', HTMLDetailsElement, element),
-    text: normalise(element.getAttribute('data-search') ?? ''),
-  };
-});
+const items = readServices().map((service) => ({
+  ...service,
+  box: find('input', HTMLInputElement, service.element),
+}));
 const knownIds = new Set(items.map((item) => item.id));
 
 /** Private windows can refuse storage, so every use is guarded. */
@@ -52,43 +34,6 @@ const storage = {
     }
   },
 };
-
-function warnAboutOldChecks() {
-  const now = new Date();
-  for (const { element } of items) {
-    const isOld = [...element.querySelectorAll('time')].some((time) => isStale(time.dateTime, now));
-    if (!isOld) continue;
-    const warning = document.createElement('p');
-    warning.className = 'stale';
-    warning.textContent = fill(messages.stale ?? '', { days: STALE_AFTER_DAYS });
-    find('.body', HTMLElement, element).prepend(warning);
-  }
-}
-
-function setUpSearch() {
-  const input = find('#search', HTMLInputElement);
-  const count = find('#count', HTMLElement);
-  const none = find('#none', HTMLElement);
-  const groups = [...document.querySelectorAll('.group')];
-
-  const update = () => {
-    let shown = 0;
-    for (const { element, text } of items) {
-      const isMatch = matches(text, input.value);
-      element.hidden = !isMatch;
-      if (isMatch) shown += 1;
-    }
-    for (const group of groups) {
-      if (group instanceof HTMLElement) {
-        group.hidden = !group.querySelector('[data-service]:not([hidden])');
-      }
-    }
-    count.textContent = fill(messages.count ?? '', { shown, total: items.length });
-    none.hidden = shown > 0;
-  };
-  input.addEventListener('input', update);
-  update();
-}
 
 function setUpTicks() {
   const progress = find('#progress', HTMLElement);
@@ -149,8 +94,8 @@ function setUpPrinting() {
   });
 }
 
-warnAboutOldChecks();
-setUpSearch();
+warnAboutOldChecks(items, messages.stale ?? '');
+setUpSearch(items, messages.count ?? '');
 setUpTicks();
 setUpPrinting();
 document.documentElement.classList.add('js');

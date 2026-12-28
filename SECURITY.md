@@ -62,4 +62,6 @@ page, and tell us in private.
 - It saves only the ticks and an offline copy of itself in the browser. One button erases both.
 - The policy is a `<meta>` tag, so it cannot stop another site from showing the page in a frame. If
   your host allows headers, also send `Content-Security-Policy: frame-ancestors 'none'`.
+- The browser extension has one permission, `activeTab`, and its policy allows no connection at all.
+  A pull request that adds a permission, a content script or a background script needs a strong reason.
 - Browser history still shows the visit. The page says so next to the safety advice.

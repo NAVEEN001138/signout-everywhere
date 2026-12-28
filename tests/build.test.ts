@@ -24,6 +24,7 @@ async function makeProject(name: string, files: Record<string, string>): Promise
   await Promise.all([
     cp(join(ROOT, 'schema'), join(root, 'schema'), { recursive: true }),
     cp(join(ROOT, 'site'), join(root, 'site'), { recursive: true }),
+    cp(join(ROOT, 'extension'), join(root, 'extension'), { recursive: true }),
     cp(join(ROOT, 'package.json'), join(root, 'package.json')),
     cp(join(ROOT, 'data', 'guidance.json'), join(root, 'data', 'guidance.json')),
     writeFile(join(root, 'data', 'approved-domains.json'), '["example.com"]'),
@@ -31,6 +32,8 @@ async function makeProject(name: string, files: Record<string, string>): Promise
       writeFile(join(root, 'data', 'services', file), text),
     ),
   ]);
+  // The real list names real services, and this project has none of them.
+  await writeFile(join(root, 'extension', 'config.json'), '{ "alsoOn": {} }');
   return root;
 }
 
@@ -61,11 +64,13 @@ describe('build', () => {
     const text = JSON.stringify(makeService());
     const unix = await makeProject('unix', { 'example-chat.json': text });
     const windows = await makeProject('windows', { 'example-chat.json': text });
-    for (const name of await readdir(join(windows, 'site'), { recursive: true })) {
-      if (!/\.(?:css|js|json)$/.test(name)) continue;
-      const path = join(windows, 'site', name);
-      const content = (await readFile(path, 'utf8')).replaceAll('\r\n', '\n');
-      await writeFile(path, content.replaceAll('\n', '\r\n'));
+    for (const folder of ['site', 'extension']) {
+      for (const name of await readdir(join(windows, folder), { recursive: true })) {
+        if (!/\.(?:css|js|json)$/.test(name)) continue;
+        const path = join(windows, folder, name);
+        const content = (await readFile(path, 'utf8')).replaceAll('\r\n', '\n');
+        await writeFile(path, content.replaceAll('\n', '\r\n'));
+      }
     }
     const today = latestToday();
     for (const root of [unix, windows]) {
@@ -79,6 +84,34 @@ describe('build', () => {
     const result = await build({ root: ROOT, outDir, today: latestToday(), includeDrafts: false });
     assert.deepEqual(result.skippedDrafts, ['hi']);
     assert.ok(!result.files.includes('site/hi.html'));
+  });
+
+  it('builds an extension with the project version and every file it loads', async () => {
+    const outDir = join(temporary, 'extension');
+    await build({ root: ROOT, outDir, today: latestToday(), includeDrafts: false });
+    const files = await readTree(join(outDir, 'extension'));
+    const names = Object.keys(files).map((name) => name.slice(1).replaceAll('\\', '/'));
+    const text = (name: string): string => files[join('/', name)] ?? '';
+    const { version } = JSON.parse(await readFile(join(ROOT, 'package.json'), 'utf8'));
+    assert.equal(JSON.parse(text('manifest.json')).version, version);
+    const loaded = [...text('popup.html').matchAll(/<(?:script|link)[^>]*(?:src|href)="([^"]+)"/g)];
+    const imported = names
+      .filter((name) => name.endsWith('.js'))
+      .flatMap((name) => [...text(name).matchAll(/from '\.\/([^']+)'/g)]);
+    assert.ok(loaded.length === 3 && imported.length >= 4);
+    for (const [, name = ''] of [...loaded, ...imported]) assert.ok(names.includes(name), name);
+  });
+
+  it('refuses a version that a browser cannot read', async () => {
+    const root = await makeProject('beta', { 'example-chat.json': JSON.stringify(makeService()) });
+    await writeFile(join(root, 'package.json'), '{ "version": "1.0.0-beta.1" }');
+    const options = {
+      root,
+      outDir: join(root, 'dist'),
+      today: latestToday(),
+      includeDrafts: false,
+    };
+    await assert.rejects(build(options), /cannot have the version "1\.0\.0-beta\.1"/);
   });
 
   it('gives the offline copy a list that matches the built files', async () => {

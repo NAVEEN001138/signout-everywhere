@@ -11,5 +11,5 @@
     "noUncheckedIndexedAccess": true,
     "noEmit": true
   },
-  "include": ["site/app.js", "site/logic.js"]
+  "include": ["site/app.js", "site/list.js", "site/logic.js"]
 }

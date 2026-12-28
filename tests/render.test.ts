@@ -5,7 +5,8 @@ import english from '../site/i18n/en.json' with { type: 'json' };
 import hindi from '../site/i18n/hi.json' with { type: 'json' };
 import { compareTranslations, type Translation, translator } from '../src/i18n.ts';
 import type { GuidanceLink } from '../src/model.ts';
-import { CONTENT_SECURITY_POLICY, escapeHtml, groupOf, renderPage } from '../src/render.ts';
+import { CONTENT_SECURITY_POLICY, renderPage } from '../src/render.ts';
+import { escapeHtml, groupOf } from '../src/render-parts.ts';
 import { EVIDENCE, makeService } from './fixtures.ts';
 
 const guidance = guidanceFile.links as GuidanceLink[];

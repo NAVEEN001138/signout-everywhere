@@ -15,7 +15,7 @@
     "lint": "biome lint --error-on-warnings .",
     "serve": "node scripts/serve.ts",
     "test": "node --test \"tests/*.test.ts\"",
-    "typecheck": "tsc --noEmit && tsc -p tsconfig.site.json && tsc -p tsconfig.sw.json",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.site.json && tsc -p tsconfig.sw.json && tsc -p tsconfig.extension.json",
     "validate": "node scripts/validate.ts"
   },
   "devDependencies": {
