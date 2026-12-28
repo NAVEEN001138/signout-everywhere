@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.site.json",
+  "compilerOptions": {
+    "module": "ES2022",
+    "target": "ES2022",
+    // The build puts both folders into one.
+    "rootDirs": ["./site", "./extension"]
+  },
+  "include": ["extension/*.js", "extension/chrome.d.ts"]
+}

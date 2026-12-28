@@ -1,0 +1,11 @@
+{
+  "here": "You are on {site}",
+  "noWebsite": "No website found in this tab. If the page is still loading, wait a moment and click the icon again.",
+  "notListed": "{site} is not in the list. Look for “devices” or “sessions” in its security settings, or in its official help pages.",
+  "knowHeading": "Could it be someone you know?",
+  "knowShort": "They may notice when you sign them out. If you feel at risk, read this first.",
+  "knowExtension": "Anyone who uses this browser can see that this extension is installed.",
+  "orderHeading": "Account hacked? Work in this order",
+  "otherHeading": "All services",
+  "privacy": "This extension looks only at the address of the tab where you click it. It sends nothing and saves nothing. Never type a password or code into it."
+}

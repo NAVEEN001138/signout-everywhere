@@ -3,7 +3,8 @@
 [![CI](https://github.com/NAVEEN001138/signout-everywhere/actions/workflows/ci.yml/badge.svg)](https://github.com/NAVEEN001138/signout-everywhere/actions/workflows/ci.yml)
 
 An open dataset of how to sign out of every device on popular online services, for the moment after
-an account is hacked. It comes with a small page for phones that helpers can share.
+an account is hacked. It comes with a small page for phones that helpers can share, and a
+[browser extension](#the-browser-extension) that shows the steps for the website you are on.
 
 Changing a password does not always remove the person who got in. They can stay signed in on their
 own device. Many services have a way to end every session, but it is hard to find when you are
@@ -45,10 +46,23 @@ $ cd signout-everywhere
 $ npm ci
 $ npm run build
 Built 42 services into dist/:
+  extension/icons/128.png
+  extension/icons/16.png
+  extension/icons/32.png
+  extension/icons/48.png
+  extension/list.js
+  extension/logic.js
+  extension/manifest.json
+  extension/match.js
+  extension/popup.css
+  extension/popup.html
+  extension/popup.js
+  extension/style.css
   services.csv
   services.json
   site/app.js
   site/index.html
+  site/list.js
   site/logic.js
   site/services.csv
   site/services.json
@@ -83,6 +97,23 @@ It never asks for personal details. It loads nothing from other sites, works off
 visit, and can be read without JavaScript. Ticks stay in the browser, and one button erases them. An
 entry shows a warning when a check is more than 180 days old.
 
+## The browser extension
+
+Click its icon on a website, such as netflix.com, and it opens the steps for that service. On other
+websites it says that the service is not in the list, and you can search all of them.
+
+It is not in a browser store yet. To try it in Chrome or Edge on a computer:
+
+1. Run `npm ci` and `npm run build`, as shown above.
+2. Open `chrome://extensions` (in Edge, `edge://extensions`) and turn on **Developer mode**.
+3. Choose **Load unpacked** and pick the folder `dist/extension`.
+
+It has one permission, `activeTab`: it can see the address of a tab only when you click the icon
+there. It cannot read or change a page, it does not run in the background, and it sends and saves
+nothing ([privacy policy](PRIVACY.md)). It shows steps. It does not sign you out by itself.
+
+Chrome on phones has no extensions. Use the page there.
+
 ## Limits
 
 - **Services change without notice.** A step that was right on its check date can be wrong today.
@@ -95,8 +126,8 @@ entry shows a warning when a check is more than 180 days old.
 - Major services are missing, among them Discord, X, Reddit, TikTok, Signal, Epic Games and Roblox.
   Their help sites could not be read by a script.
 - The Hindi text is a draft. No native speaker has reviewed it, so the normal build leaves it out.
-- The page was viewed in Chromium browsers only. It was not tested with a screen reader, in Firefox
-  or in Safari.
+- The page and the extension were tried in Chrome and Edge only. They were not tested with a
+  screen reader, in Firefox or in Safari.
 
 ## Similar projects
 
@@ -117,6 +148,7 @@ sign-out steps, what they miss, and a source and date for each claim. No data wa
 | `npm run check`    | Format, lint, types, tests, data rules and build             |
 | `npm run validate` | Only the data rules                                          |
 | `npm run build`    | Writes `dist/`                                               |
+| `npm run pack`     | Packs the built extension into a ZIP for the browser stores  |
 | `npm run serve`    | Shows the built page on this computer                        |
 | `npm run links`    | Requests every link, slowly, and reports. It changes nothing |
 

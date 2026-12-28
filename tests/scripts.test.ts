@@ -16,7 +16,7 @@ function run(name: string, ...args: string[]): Promise<{ code: number; output: s
 }
 
 describe('command line scripts', { concurrency: true }, () => {
-  for (const name of ['build.ts', 'check-links.ts', 'serve.ts', 'validate.ts']) {
+  for (const name of ['build.ts', 'check-links.ts', 'pack.ts', 'serve.ts', 'validate.ts']) {
     it(`${name} explains itself and refuses an unknown option`, async () => {
       const [help, wrong] = await Promise.all([run(name, '--help'), run(name, '--nope')]);
       assert.equal(help.code, 0);

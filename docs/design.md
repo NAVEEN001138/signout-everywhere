@@ -7,12 +7,16 @@ data/services/*.json ─┐
 data/guidance.json ───┼─> src/load.ts ──> src/dataset.ts, src/csv.ts ──> dist/services.json, .csv
 schema/*.json ────────┤   (schema, then
 src/rules.ts ─────────┘    safety rules)  src/render.ts + site/ ───────> dist/site/
+                                       src/render-popup.ts + extension/ ─> dist/extension/
 ```
 
 - `src/model.ts` has the types, and the two functions that list every claim and every link.
 - `src/rules.ts` has the rules that a schema cannot express. Most of them stop phishing links.
 - `src/links.ts` is the link checker. It gets `fetch` and `sleep` as arguments, so tests need neither.
 - `site/logic.js` has the page logic that can be tested without a browser. `site/app.js` uses it.
+- `src/render-parts.ts` and `site/list.js` are shared by the page and the extension, so both show the
+  same entry and warn about old checks in the same way.
+- `extension/match.js` decides which service a website belongs to.
 - Files in `scripts/` only read options, call `src/` and print.
 
 ## Decisions
@@ -41,6 +45,21 @@ JavaScript and saved or printed. The script adds search, ticks and age warnings.
 
 **Service worker with the network first.** A corrected link must reach readers at once, so the saved
 copy is used only when the network fails.
+
+**The extension asks for `activeTab` only.** Reading the address of the clicked tab is all it needs.
+Permission for every website would show a warning that the extension can read all data, and would be a
+risk if someone took over the project. The cost: when the icon is clicked just before the page
+changes, the browser hides the address, and the popup asks the reader to click again.
+
+**The extension shows steps and does not press buttons.** Signing out by script would need access to
+the accounts, would break when a menu changes, and would skip the safety advice.
+
+**The store package is a ZIP without compression.** `src/zip.ts` writes it in a few lines, so no
+dependency is needed, and the same source gives the same bytes on every system.
+
+**Extra sites of a service are not in the data.** `extension/config.json` says that youtube.com
+belongs to Google. That only chooses the entry to open. Nothing links there, so the list of approved
+domains stays as it is.
 
 **Age warnings run in the browser.** The build cannot know when someone will read the page. Without
 JavaScript, the page shows the dates and tells the reader to compare old ones.
@@ -79,6 +98,6 @@ None of these reach the reader.
 
 ## Not done yet
 
-- Publishing: no repository, website or package exists.
+- Publishing: the page is not online, and the extension is not in a browser store.
 - Steps in other languages than English.
 - Screen reader, Firefox and Safari tests.

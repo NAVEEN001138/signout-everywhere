@@ -1,0 +1,35 @@
+/* Loaded after style.css. A browser gives a popup at most 800 by 600 pixels. */
+body {
+  width: 25rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+main {
+  padding: 0.75rem;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+h2 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.care {
+  margin-bottom: 0.5rem;
+  padding: 0;
+}
+
+.care summary {
+  padding: 0.6rem 0.8rem;
+}
+
+.order {
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--card);
+}

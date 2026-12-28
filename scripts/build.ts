@@ -4,7 +4,8 @@ import { runCli } from '../src/args.ts';
 import { build } from '../src/build.ts';
 import { latestToday } from '../src/load.ts';
 
-const HELP = `Checks the data and writes dist/services.json, dist/services.csv and dist/site/.
+const HELP = `Checks the data and writes dist/services.json, dist/services.csv, dist/site/ and
+dist/extension/.
 
 Usage: npm run build -- [--drafts]
 
