@@ -1,5 +1,7 @@
 # signout-everywhere
 
+[![CI](https://github.com/NAVEEN001138/signout-everywhere/actions/workflows/ci.yml/badge.svg)](https://github.com/NAVEEN001138/signout-everywhere/actions/workflows/ci.yml)
+
 An open dataset of how to sign out of every device on popular online services, for the moment after
 an account is hacked. It comes with a small page for phones that helpers can share.
 
@@ -8,7 +10,7 @@ own device. Many services have a way to end every session, but it is hard to fin
 worried. This project collects those steps in one place, and shows the official source and the check
 date for every claim.
 
-**Status: 0.1.0, not released yet.** Every step was read on an official help page. None was tried
+**Status: 0.1.0, an early version.** Every step was read on an official help page. None was tried
 with a real account. AI readers wrote and checked the data, and no person has confirmed it yet. The
 numbers are in [docs/data-quality.md](docs/data-quality.md).
 
@@ -35,9 +37,11 @@ locked out. [docs/coverage.md](docs/coverage.md) lists the services that are mis
 
 ## Start in 60 seconds
 
-You need [Node.js](https://nodejs.org) 22.18 or newer. In a copy of this repository:
+You need [Node.js](https://nodejs.org) 22.18 or newer. Then:
 
 ```console
+$ git clone https://github.com/NAVEEN001138/signout-everywhere.git
+$ cd signout-everywhere
 $ npm ci
 $ npm run build
 Built 42 services into dist/:
