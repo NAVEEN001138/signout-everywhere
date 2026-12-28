@@ -12,5 +12,6 @@ removed or changed its meaning.
 - JSON Schema for the service files, and rules that keep links on approved domains.
 - Build script for `services.json`, `services.csv` and a static page that works offline.
 - English page text, and a Hindi draft that is not published until a native speaker reviews it.
+- Privacy policy, store texts and pictures, and `npm run pack` for the store package.
 - Browser extension for Chrome and Edge that opens the steps for the website in the current tab.
 - Link checker, with a weekly job that only reports.

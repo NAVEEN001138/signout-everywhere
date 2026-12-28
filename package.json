@@ -13,6 +13,7 @@
     "format:check": "biome format .",
     "links": "node scripts/check-links.ts",
     "lint": "biome lint --error-on-warnings .",
+    "pack": "node scripts/pack.ts",
     "serve": "node scripts/serve.ts",
     "test": "node --test \"tests/*.test.ts\"",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.site.json && tsc -p tsconfig.sw.json && tsc -p tsconfig.extension.json",

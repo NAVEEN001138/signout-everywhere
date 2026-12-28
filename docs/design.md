@@ -54,6 +54,9 @@ changes, the browser hides the address, and the popup asks the reader to click a
 **The extension shows steps and does not press buttons.** Signing out by script would need access to
 the accounts, would break when a menu changes, and would skip the safety advice.
 
+**The store package is a ZIP without compression.** `src/zip.ts` writes it in a few lines, so no
+dependency is needed, and the same source gives the same bytes on every system.
+
 **Extra sites of a service are not in the data.** `extension/config.json` says that youtube.com
 belongs to Google. That only chooses the entry to open. Nothing links there, so the list of approved
 domains stays as it is.

@@ -110,7 +110,7 @@ It is not in a browser store yet. To try it in Chrome or Edge on a computer:
 
 It has one permission, `activeTab`: it can see the address of a tab only when you click the icon
 there. It cannot read or change a page, it does not run in the background, and it sends and saves
-nothing. It shows steps. It does not sign you out by itself.
+nothing ([privacy policy](PRIVACY.md)). It shows steps. It does not sign you out by itself.
 
 Chrome on phones has no extensions. Use the page there.
 
@@ -148,6 +148,7 @@ sign-out steps, what they miss, and a source and date for each claim. No data wa
 | `npm run check`    | Format, lint, types, tests, data rules and build             |
 | `npm run validate` | Only the data rules                                          |
 | `npm run build`    | Writes `dist/`                                               |
+| `npm run pack`     | Packs the built extension into a ZIP for the browser stores  |
 | `npm run serve`    | Shows the built page on this computer                        |
 | `npm run links`    | Requests every link, slowly, and reports. It changes nothing |
 
